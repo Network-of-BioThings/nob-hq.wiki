@@ -1,12 +1,12 @@
-**What** 1st Network of BioThings Hackathon
+**What**: 1st Network of BioThings Hackathon
 
-**When** April 26-27, 2014
+**When**: April 26-27, 2014
 
-**Where** This hackathon will be held concurrently at **two** sites (more info below):
+**Where**: This hackathon will be held concurrently at **two** sites (more info below):
 * Li Ka Shing Center @ Stanford University
 * Maastricht University
 
-Despite the massive amount of biomedical literature, only a small amount is available in a form that is readily computable. The National Center for Biomedical Ontology (NCBO) is hosting the first hackathon to develop a comprehensive Network of BioThings (proteins, genes, pathways, mutations, drugs, diseases) extracted from scientific research articles and integrated with public biomedical data (see blog post http://goo.gl/i91ngK). During this hackathon, we will (1) identify motivating use cases, (2) define a shared, sustainable, multi-component infrastructure to build the NoB, and (3) implement common data representations, ontology-based programmatic interfaces, and develop cool applications. We will do this in an open, scalable, responsive manner so that it becomes a major asset for hackers and biomedical researchers worldwide. 
+**Why**: Despite the massive amount of biomedical literature, only a small amount is available in a form that is readily computable. The National Center for Biomedical Ontology (NCBO) is hosting the first hackathon to develop a comprehensive Network of BioThings (proteins, genes, pathways, mutations, drugs, diseases) extracted from scientific research articles and integrated with public biomedical data (see blog post http://goo.gl/i91ngK). During this hackathon, we will (1) identify motivating use cases, (2) define a shared, sustainable, multi-component infrastructure to build the NoB, and (3) implement common data representations, ontology-based programmatic interfaces, and develop cool applications. We will do this in an open, scalable, responsive manner so that it becomes a major asset for hackers and biomedical researchers worldwide. 
 
 This Hackathon will feature
   * networking and mentoring with leading researchers and experts
@@ -16,7 +16,7 @@ This Hackathon will feature
    * $500 for most sustainable infrastructure design
    * 2x$500 for best applications
 
-We’re looking for:
+**Who**: We’re looking for:
   * Hackers and Mentors
   * Biologists, Text Miners and Data Wranglers
   * Ontologists, Terminologists, and Data Linkers
@@ -30,8 +30,9 @@ Come join us for 2 days of networking, designing, and coding culminating in priz
 
 ## The Stanford Site
 
-**Location** Li Ka Shing Center
-**Registration** $50 per participant - Registration site: TBA
+**Location**: Li Ka Shing Center
+
+**Registration**: $50 per participant - Registration site: TBA
 
 ### Tentative Schedule
 ***Saturday April 26***
