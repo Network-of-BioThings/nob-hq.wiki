@@ -2,9 +2,9 @@
 
 **When** April 26-27, 2014
 
-**Where** Li Ka Shing Center @ Stanford University
-
-**How** $50 per participant - Registration site: TBA
+**Where** This hackathon will be held concurrently at **two** sites (more info below):
+* Li Ka Shing Center @ Stanford University
+* Maastricht University
 
 Despite the massive amount of biomedical literature, only a small amount is available in a form that is readily computable. The National Center for Biomedical Ontology (NCBO) is hosting the first hackathon to develop a comprehensive Network of BioThings (proteins, genes, pathways, mutations, drugs, diseases) extracted from scientific research articles and integrated with public biomedical data (see blog post http://goo.gl/i91ngK). During this hackathon, we will (1) identify motivating use cases, (2) define a shared, sustainable, multi-component infrastructure to build the NoB, and (3) implement common data representations, ontology-based programmatic interfaces, and develop cool applications. We will do this in an open, scalable, responsive manner so that it becomes a major asset for hackers and biomedical researchers worldwide. 
 
@@ -27,6 +27,11 @@ We’re looking for:
   * Domain experts to advise on motivating use cases
 
 Come join us for 2 days of networking, designing, and coding culminating in prize-winning pitches and demos!
+
+## The Stanford Site
+
+**Location** Li Ka Shing Center
+**Registration** $50 per participant - Registration site: TBA
 
 ### Tentative Schedule
 ***Saturday April 26***
