@@ -1,4 +1,4 @@
-**What**: 1st Network of BioThings Hackathon
+**What**: 2014 NCBO Hackathon: Network of BioThings
 
 **When**: April 26-27, 2014
 
