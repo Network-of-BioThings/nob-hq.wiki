@@ -63,3 +63,11 @@ Come join us for 2 days of networking, designing, and coding culminating in priz
 
 **Sponsor**
 NCBO The National Center for Biomedical Ontology (NCBO) is an NIH funded center to support biomedical research through tools and resources for ontology-based analyses. The NCBO is home to BioPortal, a repository of over 350 biomedical ontologies, and provides services to annotate text with ontology terms, and ontology-based data exploration. For more information, see the website at http://www.bioontology.org 
+
+## The Maastricht University site
+
+**Location**: Maastricht University, building [UNS50](http://www.maastrichtuniversity.nl/web/Main/Sitewide/Content/HowToGetToUNS50FHML.htm)
+
+**Registration**: TBA
+
+**Schedule**: TBA
