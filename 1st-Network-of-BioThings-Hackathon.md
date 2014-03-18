@@ -32,7 +32,7 @@ Come join us for 2 days of networking, designing, and coding culminating in priz
 
 **Location**: Li Ka Shing Center
 
-**Registration**: $50 per participant - Registration site: TBA
+**Registration**: $50 per participant - register [registration site](http://app.certain.com/profile/form/index.cfm?PKformID=0x17573118de1&)
 
 ### Tentative Schedule
 ***Saturday April 26***
