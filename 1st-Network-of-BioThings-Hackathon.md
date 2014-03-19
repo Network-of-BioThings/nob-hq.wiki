@@ -68,6 +68,6 @@ NCBO The National Center for Biomedical Ontology (NCBO) is an NIH funded center 
 
 **Location**: Maastricht University, building [UNS50](http://www.maastrichtuniversity.nl/web/Main/Sitewide/Content/HowToGetToUNS50FHML.htm)
 
-**Registration**: TBA
+**Registration**: http://projects.bigcat.unimaas.nl/hackaton-biothings/
 
 **Schedule**: TBA
