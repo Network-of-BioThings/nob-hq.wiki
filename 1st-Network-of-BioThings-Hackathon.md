@@ -30,11 +30,11 @@ Come join us for 2 days of networking, designing, and coding culminating in priz
 
 ## The Stanford Site
 
-**Location**: Li Ka Shing Center
+**Location**: Li Ka Shing Center, Stanford University, Stanford, California
 
 **Registration**: $50 per participant - register [here](http://app.certain.com/profile/form/index.cfm?PKformID=0x17573118de1&) - Max 60 participants - first come first served!
 
-### Tentative Schedule
+### Schedule
 ***Saturday April 26***
 
 8:30AM: Registration and Breakfast
@@ -68,8 +68,28 @@ NCBO The National Center for Biomedical Ontology (NCBO) is an NIH funded center 
 
 **Web site**: http://projects.bigcat.unimaas.nl/hackaton-biothings/
 
-**Location**: Maastricht University, building [UNS50](http://www.maastrichtuniversity.nl/web/Main/Sitewide/Content/HowToGetToUNS50FHML.htm)
+**Location**: Maastricht University, building [UNS50](http://www.maastrichtuniversity.nl/web/Main/Sitewide/Content/HowToGetToUNS50FHML.htm), Netherlands
 
 **Registration**: http://projects.bigcat.unimaas.nl/hackaton-biothings/register/
 
-**Schedule**: TBA
+###Schedule
+
+***Saturday, April 26***
+
+12:00: Registration and Brunch
+
+12:30: Introductions, Problem Statement, Ideas session
+
+13:15: Project Pitches and Team Formation
+
+14:00: Tutorials
+
+18:00: Progress Reports (broadcasting to US site)
+
+19:00: Pizza
+
+***Sunday, April 27***
+
+11:00: Watch video progress results of the S. Francisco Team  and  Brunch
+
+16:30: Pitches and Demos
