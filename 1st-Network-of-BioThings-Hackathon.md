@@ -1,4 +1,4 @@
-**What**: 1st Network of BioThings Hackathon ([#networkbiothings](https://twitter.com/search?q=%23networkbiothings&f=realtime))
+**What**: 1st Network of BioThings Hackathon ([#networkofbiothings](https://twitter.com/search?q=%23networkbiothings&f=realtime))
 
 **When**: April 26-27, 2014
 
