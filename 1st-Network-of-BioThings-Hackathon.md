@@ -28,9 +28,9 @@ This Hackathon will feature
 
 Come join us for 2 days of networking, designing, and coding culminating in prize-winning pitches and demos!
 
-## The Stanford Site
+## North American Site
 
-**Location**: Li Ka Shing Center, Stanford University, Stanford, California
+**Location**: 101, Li Ka Shing Center, Stanford University, Stanford, California
 
 **Registration**: $50 per in-person participant; free for remote participants - register [here](http://app.certain.com/profile/form/index.cfm?PKformID=0x17573118de1&) - Max 60 participants - first come first served!
 
@@ -49,7 +49,9 @@ Come join us for 2 days of networking, designing, and coding culminating in priz
 
 6:00PM: Progress Reports
 
-7:30PM: Dinner in Palo Alto
+7:15PM: Transportation leaves for restaurant
+
+7:30PM: Dinner at the [Left Bank in Menlo Park](http://goo.gl/i1mo2u)
 
 ***Sunday April 27***
 
@@ -64,17 +66,17 @@ Come join us for 2 days of networking, designing, and coding culminating in priz
 **Sponsor**
 NCBO The National Center for Biomedical Ontology (NCBO) is an NIH funded center to support biomedical research through tools and resources for ontology-based analyses. The NCBO is home to BioPortal, a repository of over 350 biomedical ontologies, and provides services to annotate text with ontology terms, and ontology-based data exploration. For more information, see the website at http://www.bioontology.org 
 
-## The Maastricht University site
+## European Site
 
 **Web site**: http://projects.bigcat.unimaas.nl/hackaton-biothings/
 
-**Location**: Maastricht University, building [UNS50](http://www.maastrichtuniversity.nl/web/Main/Sitewide/Content/HowToGetToUNS50FHML.htm), Netherlands
+**Location**: Maastricht, Netherlands
 
 **Registration**: http://projects.bigcat.unimaas.nl/hackaton-biothings/register/
 
 ###Schedule
 
-***Saturday, April 26***
+***Sunday, April 27***
 
 12:00: Registration and Brunch
 
@@ -88,8 +90,6 @@ NCBO The National Center for Biomedical Ontology (NCBO) is an NIH funded center 
 
 19:00: Pizza
 
-***Sunday, April 27***
-
-11:00: Watch video progress results of the S. Francisco Team  and  Brunch
+***Monday, April 28***
 
 16:30: Pitches and Demos
