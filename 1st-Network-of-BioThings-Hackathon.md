@@ -32,7 +32,7 @@ Come join us for 2 days of networking, designing, and coding culminating in priz
 
 **Location**: Li Ka Shing Center, Stanford University, Stanford, California
 
-**Registration**: $50 per participant - register [here](http://app.certain.com/profile/form/index.cfm?PKformID=0x17573118de1&) - Max 60 participants - first come first served!
+**Registration**: $50 per in-person participant; free for remote participants - register [here](http://app.certain.com/profile/form/index.cfm?PKformID=0x17573118de1&) - Max 60 participants - first come first served!
 
 ### Schedule
 ***Saturday April 26***
