@@ -7,4 +7,5 @@
 * contact: Michel Dumontier
 * [wiki](https://github.com/bio2rdf/bio2rdf-scripts/wiki)
 * [Bio2RDF Release 2 Datasets](http://download.bio2rdf.org/release/2/release.html)
-* [Bio2RDF Release 3 Datasets](http://download.bio2rdf.org/release/3/release.html)
+* [Bio2RDF Release 3 Datasets](http://download.bio2rdf.org/release/3/release.html) - beta
+* [Tutorial material](https://github.com/bio2rdf/bio2rdf-scripts/wiki/Bio2RDF-Release-2-ICBO-Tutorials)
