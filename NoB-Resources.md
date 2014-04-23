@@ -1,0 +1,11 @@
+**[NCBO BioPortal](http://bioportal.bioontology.org)**
+BioPortal is a repository of over 350 biomedical ontologies, and provides services to annotate text with ontology terms, and ontology-based data exploration
+* contact: Manuel Salvadores, Paul Alexander
+* [REST API](http://data.bioontology.org/documentation) 
+* [SPARQL](http://www.bioontology.org/wiki/index.php/SPARQL_BioPortal)
+
+**[Bio2RDF](http://bio2rdf.org)**
+* contact: Michel Dumontier
+* [wiki](https://github.com/bio2rdf/bio2rdf-scripts/wiki)
+* [Bio2RDF Release 2 Datasets](http://download.bio2rdf.org/release/2/release.html)
+* [Bio2RDF Release 3 Datasets](http://download.bio2rdf.org/release/3/release.html)
