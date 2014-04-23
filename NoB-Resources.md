@@ -1,12 +1,9 @@
-**[NCBO BioPortal](http://bioportal.bioontology.org)**
-
-BioPortal is a repository of over 350 biomedical ontologies, and provides services to annotate text with ontology terms, and ontology-based data exploration
+**[NCBO BioPortal](http://bioportal.bioontology.org)** is a repository of over 350 biomedical ontologies, and provides services to annotate text with ontology terms, and ontology-based data exploration
 * contact: Manuel Salvadores, Paul Alexander
 * [REST API](http://data.bioontology.org/documentation) 
 * [SPARQL](http://www.bioontology.org/wiki/index.php/SPARQL_BioPortal)
 
-**[Bio2RDF](http://bio2rdf.org)**
-Bio2RDF is an open-source project that uses Semantic Web technologies to build and provide the largest network of Linked Data for the Life Sciences. Bio2RDF defines a set of simple conventions to create RDF(S) compatible Linked Data from a diverse set of heterogeneously formatted sources obtained from multiple data providers.
+**[Bio2RDF](http://bio2rdf.org)** is an open-source project that uses Semantic Web technologies to build and provide the largest network of Linked Data for the Life Sciences. Bio2RDF defines a set of simple conventions to create RDF(S) compatible Linked Data from a diverse set of heterogeneously formatted sources obtained from multiple data providers.
 * contact: Michel Dumontier
 * [wiki](https://github.com/bio2rdf/bio2rdf-scripts/wiki)
 * [Bio2RDF Release 2 Datasets](http://download.bio2rdf.org/release/2/release.html)
