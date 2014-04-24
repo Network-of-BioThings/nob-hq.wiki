@@ -76,7 +76,7 @@ NCBO The National Center for Biomedical Ontology (NCBO) is an NIH funded center 
 
 ###Schedule
 
-***Sunday, April 27***
+***Saturday, April 26***
 
 12:00: Registration and Brunch
 
@@ -90,6 +90,6 @@ NCBO The National Center for Biomedical Ontology (NCBO) is an NIH funded center 
 
 19:00: Pizza
 
-***Monday, April 28***
+***Sunday, April 29***
 
 16:30: Pitches and Demos
