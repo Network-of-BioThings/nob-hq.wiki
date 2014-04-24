@@ -15,6 +15,6 @@
 
 **[MyGene.info](http://mygene.info)** is a cloud-based solution to abstract the task of building a gene annotation database into a set of scalable and extensible web services. End users have access to two simple-to-use REST web services for gene annotation query and retrieval, without worrying about designing, building and maintaining a dedicated database. The current system is being extended to allow user contributions and the same concept can be applied to other biological annotations (e.g. variants). 
 * contact: Chunlei Wu, Andrew Su
-* [interactive API](http://mygene.info/v2/api) [documentation](http://mygene.info/#documentation)
+* [interactive API](http://mygene.info/v2/api) and [documentation](http://mygene.info/#documentation)
 * [Python client](https://pypi.python.org/pypi/mygene/)
  
