@@ -13,3 +13,7 @@ to be filled in by participants!
 ### N of 1 cancer description
 * description: [post](https://docs.google.com/document/d/1aoE7niFOi73-oc0sSwCREf_9rAJ2jqOzcItmxlnYHiY/pub) 
 * proposer: Ben Ainscough
+
+### Variant annotations
+* description: [post](http://sulab.org/2014/04/nob-hackathon-idea-building-network-of-variant-annotations/)
+* proposer: Chunlei Wu
