@@ -32,3 +32,7 @@ Network of BioThings Use cases to be filled in by participants!  Note that the p
 ### An interface for browsing networks of biothings with a dial for controlling the confidence (e.g. precision/recall) of the presented edges.
 * description: **Input**: triples with confidence ratings **Output**: human interface for browsing (start with simple text search) **candidate implementations**: web
 * proposer: Ben Good
+
+### Stable, fast, accurate text mining Web service for extracting gene-gene interactions from text.
+* description: **Input**: abstract-length text **Output**: a network of interactions **example use** [Factoid](http://factoid.baderlab.org/)
+* proposer: Gary Bader (_in absentia_) 
