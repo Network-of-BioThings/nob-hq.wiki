@@ -13,7 +13,7 @@
 **[BridgeDb](http://bridgedb.org)** provides a framework for identifier mapping and annotation for genes, proteins, metabolites and drugs. The project includes default databases that cover dozens of species and over hundred major identifier and annotation datasources. BridgeDb is also hosted as a web service for REST queries.
  * contact: 
   * @Standford: Alexander Pico, Anders Riutta
-  * @Maastricht: Chris Evelo, Tina Kutmon, Egon Willighagen, Andra Waagmeester 
+  * @Maastricht: Chris Evelo, Tina Summer-Kutmon 
  * [Web service](http://bridgedb.org/wiki/BridgeWebservice)
  * [Supported Species](http://webservice.bridgedb.org/contents)
  * [Supported Datasources](http://bridgedb.org/browser/trunk/org.bridgedb.bio/resources/org/bridgedb/bio/datasources.txt)
@@ -30,7 +30,7 @@
 **[WikiPathways](http://wikipathways.org)** is a community-curated database of biological pathways. Pathway information is captured as human readable diagrams which are drawn and annotated with standard database identifiers, ontology terms and pubmed references. The data is available as XML and SVG, via REST web services, and, *of course*, as RDF and Linked Data.
  * contact: 
   * @Standford: Alexander Pico, Anders Riutta
-  * @Maastricht: Chris Evelo, Tina Kutmon, Egon Willighagen, Andra Waagmeester 
+  * @Maastricht: Chris Evelo, Tina Summer-Kutmon
  * [REST API](http://wikipathways.org/index.php/Help:WikiPathways_Webservice/API)
  * [Vocabularies](http://vocabularies.wikipathways.org/)
  * [SPARQL Endpoint](http://sparql.wikipathways.org/)
