@@ -1,14 +1,13 @@
-Network of BioThings Use cases
-to be filled in by participants!
+Network of BioThings Use cases to be filled in by participants!  Note that the projects that have a proposer labeled "**_in absentia_**" are free to be claimed by anyone at the hackathon!
 
 
 ### Identification and visualization of subnetworks of genes that are expressed and co-regulated
 * description: [post](https://groups.google.com/d/msg/network-of-biothings/J18IXD8g0fM/qeymnKijoEgJ) 
-* proposer: Melissa Haendel
+* proposer: Melissa Haendel (_in absentia_)
 
 ### Extraction gene-drug-disease-etc. relationships from clinicaltrials.org  
 * description: [post](https://groups.google.com/d/msg/network-of-biothings/XPkU1pgojws/cmNk340LcekJ) 
-* proposer: Obi Griffith
+* proposer: Obi Griffith (_in absentia_)
 
 ### N of 1 cancer description
 * description: [post](https://docs.google.com/document/d/1aoE7niFOi73-oc0sSwCREf_9rAJ2jqOzcItmxlnYHiY/pub) 
@@ -20,4 +19,4 @@ to be filled in by participants!
 
 ### Resource Identification Initiative
 * description: [post](http://blog.neuinfo.org/index.php/essays/rrids-are-in-the-wild-thanks-to-jcn-and-peerj) [brief discussion](https://groups.google.com/forum/#!topic/network-of-biothings/RDj1aTUtgXQ)
-* proposer: Anita 
+* proposer: Anita Bandrowski (_in absentia_)
