@@ -17,4 +17,13 @@
 * contact: Chunlei Wu, Andrew Su
 * [interactive API](http://mygene.info/v2/api) and [documentation](http://mygene.info/#documentation)
 * [Python client](https://pypi.python.org/pypi/mygene/)
+
+**[WikiPathways](http://wikipathways.org)** is a community-curated database of biological pathways. Pathway information is captured as human readable diagrams which are drawn and annotated with standard database identifiers, ontology terms and pubmed references. The data is available as XML and SVG, via REST web services, and, *of course*, as RDF and Linked Data.
+ * contact: 
+  * @Standford: Alexander Pico, Anders Riutta
+  * @Maastricht: Chris Evelo, Tina Kutmon, Egon Willighagen, Andra Waagmeester 
+ * [REST API](http://wikipathways.org/index.php/Help:WikiPathways_Webservice/API)
+ * [Vocabularies](http://vocabularies.wikipathways.org/)
+ * [SPARQL Endpoint](http://sparql.wikipathways.org/)
+ * [Example SPARQL Queries](http://wikipathways.org/index.php/Help:WikiPathways_Sparql_queries)  
  
