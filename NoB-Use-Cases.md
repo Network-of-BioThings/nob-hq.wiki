@@ -24,3 +24,7 @@ Network of BioThings Use cases to be filled in by participants!  Note that the p
 ### Collaborative Ontology Term Mapping resource
 * description: While many term-to-term mapping resources do exist, many more are needed, automated techniques are not perfect, and manual curation remains the gold standard.  We propose a web application that would enable manual ontology term mapping as well as capturing the created mappings for re-use.  It would build on existing resources such as Monarch and NCBO BioPortal.  
 * proposer: Ben Good, Michel Dumontier, Andrew Su.
+
+### A crowdsourced triple rating service
+* description: **Input**: triples mined from text, **Output**: triples rated for believability, evidence, interestingness.  **candidate implementations**: mechanical turk, game, web/mobile.
+* proposer: Ben Good
