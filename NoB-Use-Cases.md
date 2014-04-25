@@ -28,3 +28,7 @@ Network of BioThings Use cases to be filled in by participants!  Note that the p
 ### A crowdsourced triple rating service
 * description: **Input**: triples mined from text, **Output**: triples rated for believability, evidence, interestingness.  **candidate implementations**: mechanical turk, game, web/mobile.
 * proposer: Ben Good
+
+### An interface for browsing networks of biothings with a dial for controlling the confidence (e.g. precision/recall) of the presented edges.
+* description: **Input**: triples with confidence ratings **Output**: human interface for browsing (start with simple text search) **candidate implementations**: web
+* proposer: Ben Good
