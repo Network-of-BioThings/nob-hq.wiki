@@ -29,6 +29,14 @@ Network of BioThings Use cases to be filled in by participants!  Note that the p
 * description: **Input**: triples mined from text, **Output**: triples rated for believability, evidence, interestingness.  **candidate implementations**: mechanical turk, game, web/mobile.
 * proposer: Ben Good
 
+### Text mining drug-disease association verification
+* description: Given a prediction of an association between a drug and a disease (so either a drug-indication association, or drug-adverse event association), examine the existing public data, to give a thumbs up or thumbs down. 
+* proposer: Nigam Shah (_in absentia_) 
+
+### Network-based verfication of predicted drug-drug-event triples
+* description: Given a predicted list of drug-drug-event triples, assign a plausibility score by analyzing the network of biothings. ~5900 predictions at: http://goo.gl/kA2Uph
+* proposer: Nigam Shah (_in absentia_) 
+
 ### An interface for browsing networks of biothings with a dial for controlling the confidence (e.g. precision/recall) of the presented edges.
 * description: **Input**: triples with confidence ratings **Output**: human interface for browsing (start with simple text search) **candidate implementations**: web
 * proposer: Ben Good
@@ -36,3 +44,12 @@ Network of BioThings Use cases to be filled in by participants!  Note that the p
 ### Stable, fast, accurate text mining Web service for extracting gene-gene interactions from text.
 * description: **Input**: abstract-length text **Output**: a network of interactions **example use** [Factoid](http://factoid.baderlab.org/)
 * proposer: Gary Bader (_in absentia_) 
+
+### Network-based identification of medical devices linked to adverse events
+* description: Analyze the NoB and make a list of medical devices that are associated with adverse events, and sort them for further review
+* proposer: Nigam Shah (_in absentia_) 
+
+### CLick-graph analysis of Wikipedia to identify synonyms
+* description: Analyze the click-graph of wikipedia accesses, and learn common synonyms for medical concepts. (e.g. what searches land you on the page for myocardial infarction).
+* proposer: Nigam Shah (_in absentia_) 
+
