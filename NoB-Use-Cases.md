@@ -17,3 +17,7 @@ to be filled in by participants!
 ### Variant annotations
 * description: [post](http://sulab.org/2014/04/nob-hackathon-idea-building-network-of-variant-annotations/)
 * proposer: Chunlei Wu
+
+### Resource Identification Initiative
+* description: [post](http://blog.neuinfo.org/index.php/essays/rrids-are-in-the-wild-thanks-to-jcn-and-peerj) [brief discussion](https://groups.google.com/forum/#!topic/network-of-biothings/RDj1aTUtgXQ)
+* proposer: Anita 
