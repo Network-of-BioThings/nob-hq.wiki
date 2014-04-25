@@ -49,7 +49,14 @@ Network of BioThings Use cases to be filled in by participants!  Note that the p
 * description: Analyze the NoB and make a list of medical devices that are associated with adverse events, and sort them for further review
 * proposer: Nigam Shah (_in absentia_) 
 
-### CLick-graph analysis of Wikipedia to identify synonyms
+### Click-graph analysis of Wikipedia to identify synonyms
 * description: Analyze the click-graph of wikipedia accesses, and learn common synonyms for medical concepts. (e.g. what searches land you on the page for myocardial infarction).
 * proposer: Nigam Shah (_in absentia_) 
+
+### Finding drugs for target proteins
+* description: Interrogate the NoB for drugs that could modulate a set of targets. Identify key features about these drugs -> chemical functional groups, known indications, known adverse events, and pathways.
+* proposer: Michel Dumontier
+
+
+
 
