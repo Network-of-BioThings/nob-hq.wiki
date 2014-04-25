@@ -1,10 +1,9 @@
 Network of BioThings Use cases
 to be filled in by participants!
 
-1. *title*
 
-description:
+1. Identification and visualization of subnetworks of genes that are expressed and co-regulated. 
 
-proposer(s):
+description: [post](https://groups.google.com/d/msg/network-of-biothings/J18IXD8g0fM/qeymnKijoEgJ)
 
-endorser(s):
+proposer: Melissa Haendel
