@@ -57,7 +57,7 @@ Network of BioThings Use cases to be filled in by participants!  Note that the p
 * description: Interrogate the NoB for drugs that could modulate a set of targets. Identify key features about these drugs -> chemical functional groups, known indications, known adverse events, and pathways.
 * proposer: Michel Dumontier
 
-### Mapping EHR lab codes to molecular LOD
+### Mapping EHR lab codes to molecular biothings
 * description: Given a set of lab prescription code labels (such as Glucose, Urine) coming from EHR, define good quality mappings to an ontology (LOINC?), then to relevant LOD. 
 * proposer: Adrien Coulet, Michel Dumontier
 
