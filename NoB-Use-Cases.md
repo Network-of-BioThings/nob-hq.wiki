@@ -63,4 +63,10 @@ Network of BioThings Use cases to be filled in by participants!  Note that the p
 * description: Given a set of lab prescription code labels (such as Glucose, Urine) coming from EHR, define good quality mappings to an ontology (LOINC?), then to relevant LOD. 
 * proposer: Adrien Coulet, Michel Dumontier
 
-
+### Concept recognition in text using patterns combining syntactic and semantic elements 
+* description: Identify biomedical ontology concepts in text. The [CRAFT corpus](http://bionlp-corpora.sourceforge.net/CRAFT/) contains gold standard manually created semantic annotations of concepts from 8 biomedical ontologies (CL, ChEBI, GO:BP/MF/CC, SO, PRO, NCBITaxon) as well as syntactic annotation (sentence segmentation, tokenization, POS, PennTreeBank) and can be used for training and evaluation. Sub-projects include:
+   * Defining a pattern language for combining syntactic and semantic pattern elements
+   * A tool for visualizing a set of patterns matching (or not) against positive and negative examples (like a regex tester) 
+   * Learning patterns from training data
+   * Evaluate different measures of precision and recall (for example, semantic similarity vs. all-or-nothing evaluation) for effects on training and evaluation.
+* proposer: Mike Bada, Kevin Livingston
