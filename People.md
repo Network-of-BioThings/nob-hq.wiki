@@ -72,3 +72,4 @@ Yen Low, Postdoc, Stanford Biomedical Informatics Research
 Jack Park
 * expertise: collaboraboration software development, knowledge rep and reasoning, NLP, ontology, topic maps
 * projects: knowledge gardens, [SolrSherlock](http://debategraph.org/SolrSherlock)
+* presentations://slideshare.net/jackpark
