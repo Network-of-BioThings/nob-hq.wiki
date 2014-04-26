@@ -52,3 +52,7 @@ Yen Low, Postdoc, Stanford Biomedical Informatics Research
 [Maeoll Kim](http://www.bio.sdsu.edu/pub/andy/Students.html), Graduate Student @ Bohonak Lab/SDSU
 * expertise: network admin, biology, shell scripting, Python, C/C++, Java, bioinformatics
 * projects: Isolation by Resistance Desktop Port
+
+[Jeffrey Grethe](https://www.linkedin.com/in/jgrethe), Associate Director @ Center for Research in Biological Systems, University of California San Diego
+* expertise: neuroscience, bioinformatics, data science, linked data, semantic web, bioinformatics
+* projects: [Neuroscience Information Framework](http://neuinfo.org), [SciCrunch](http://scicrunch.org), [NIDDK Information Network](http://dknet.org), [Monarch Initiative](http://monarchinitiative.org)
