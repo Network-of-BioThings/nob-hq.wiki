@@ -56,3 +56,7 @@ Yen Low, Postdoc, Stanford Biomedical Informatics Research
 [Jeffrey Grethe](https://www.linkedin.com/in/jgrethe), Associate Director @ Center for Research in Biological Systems, University of California San Diego
 * expertise: neuroscience, bioinformatics, data science, linked data, semantic web, bioinformatics
 * projects: [Neuroscience Information Framework](http://neuinfo.org), [SciCrunch](http://scicrunch.org), [NIDDK Information Network](http://dknet.org), [Monarch Initiative](http://monarchinitiative.org)
+
+[Ben Ainscough](http://www.linkedin.com/pub/ben-ainscough/59/47b/b59), Graduate Student @ Mardis/Griffith Lab @ The Genome Institute at WashU
+*expertise: bioinformatics, genomics, perl, python, Java, C++
+*projects: cancer genomics, translational research
