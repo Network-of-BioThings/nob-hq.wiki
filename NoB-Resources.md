@@ -47,3 +47,7 @@
 * contact: 
   * browser and plugin: Janet Piñero
   * Linked Data: Núria Queralt Rosinach
+
+**[ENCODE](https://www.encodedcc.org/)** a comprehensive parts list of functional elements in the human genome, including elements that act at the protein and RNA levels, and regulatory elements that control cells and circumstances in which a gene is active. 
+* contact:
+  * Venkat Malladi
