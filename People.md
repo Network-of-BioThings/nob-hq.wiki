@@ -71,7 +71,7 @@ Jack Park
 * expertise: data modeling, ontologies, genomics, bioinformatics
 * projects: ENCODE
 
-Yen Low, Postdoc, Stanford Biomedical Informatics Research
+[Yen Low] (http://www.linkedin.com/pub/yen-sia-low/2/998/875), Postdoc, Stanford Biomedical Informatics
 * expertise: cheminformatics, data mining, epidemiology, pharmacokinetics
 * projects: Drug-drug interactions, drug epidemiology studies
 * interested use cases: proteins -> drugs, drug-drug-events
