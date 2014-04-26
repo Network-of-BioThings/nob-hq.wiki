@@ -17,3 +17,7 @@
 [Venkat Malladi](http://cherrylab.stanford.edu/people/ENCODE-staff.html), Data Wrangler @ Stanford
 * expertise: data modeling, ontologies, genomics, bioinformatics
 * projects: ENCODE
+
+[Manuel Salvadores](http://msalvadores.me), Software Engineer @ NCBO/Stanford 
+* expertise: RDF, SPARQL, BioPortal
+* projects: NCBO, BioPortal, 4store
