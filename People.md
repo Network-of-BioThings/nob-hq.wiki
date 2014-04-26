@@ -61,8 +61,9 @@ Jack Park
 * projects: [NCBO BioPortal](http://bioportal.bioontology.org)
 
 [Robin Haw](http://ca.linkedin.com/in/robinhaw), Scientific Associate and Outreach Coordinator @ Reactome, Ontario Institute for Cancer Research.
-* expertise: microbiologist, geneticist, genomics, proteomics, data curation
+* expertise: microbiology, genetics, genomics, proteomics, data curation
 * projects: [Reactome] (http://www.reactome.org)
+* interests: variant-disease annotation, pathway curation and text mining
 
 [Sean Mooney](http://thebuck.org/mooneyLab/), Associate Prof and Dir of bioinformatics, Buck Institute (also Berkeley, USC, and Indiana U)
 * expertise: genetic variants, ontologies, bioinformatics, web development
