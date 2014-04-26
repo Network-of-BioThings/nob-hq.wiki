@@ -36,3 +36,6 @@
 
 [Adrien Coulet](www.loria.fr/~coulet/), Assistant Professor @ University of Lorraine, France & Inria
 * expertise: ontology, linked data, semantic web, knowledge extraction
+
+[Sean Mooney](http://thebuck.org/mooneyLab/), Associate Prof and Dir of bioinformatics, Buck Institute (also Berkeley, USC, and Indiana U)
+* expertise: genetic variants, ontologies, bioinformatics, web development
