@@ -5,5 +5,5 @@
  * people interested in this tutorial:
 
 ### 3. WikiPathways - Alex Pico
-Finding and editing pathways, and programmatic access to pathway data,
+Finding and editing biological pathways, and programmatic access to pathway data.
  * people interested in this tutorial:
