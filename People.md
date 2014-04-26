@@ -29,3 +29,6 @@
 [Nikhil R Podduturi](http://cherrylab.stanford.edu/people/ENCODE-staff.html), Research Engineer @ Stanford
 * expertise: ontologies, genomics, bioinformatics, GPGPU, Java, C/C++, CUDA, Python etc
 * projects: ENCODE, SGD
+
+[Adrien Coulet](www.loria.fr/~coulet/), Assistant Professor @ University of Lorraine, France & Inria
+* expertise: ontology, linked data, semantic web, knowledge extraction
