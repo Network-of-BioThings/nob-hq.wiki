@@ -52,3 +52,7 @@
 **[ENCODE](https://www.encodedcc.org/)** a comprehensive parts list of functional elements in the human genome, including elements that act at the protein and RNA levels, and regulatory elements that control cells and circumstances in which a gene is active. 
 * contact:
   * Venkat Malladi
+
+**[NDEx](http://www.ndexbio.org)** open-source REST server platform enabling sharing, storing, accessing, and publishing biological networks in multiple formats. Public website based on the NDEx platform in beta. Mission to enable applications based on the NDEx server platform.
+* contact:
+   * Dexter Pratt
