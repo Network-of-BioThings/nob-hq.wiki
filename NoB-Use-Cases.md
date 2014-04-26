@@ -105,3 +105,10 @@ Useful tool that give a referent unified source of  the genetic variation enviro
 3.Stable, fast, accurate text mining Web service for extracting gene-gene interactions from text.
 Useful for the step of the prediction of gene-gene interaction after considering the genetic variation influence.
 We would like to suggest also text-mining services that allow to further characterize gene-disease associations. 
+
+### PubMed++
+* Proposers: Jonathan Mortensen
+* Goal: Augment pubmed search results with NoB data
+* This use-case provides a nice, constrained project for the Hackathon
+* Components:
+
