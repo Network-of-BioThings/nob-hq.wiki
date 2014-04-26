@@ -45,7 +45,7 @@ Yen Low, Postdoc, Stanford Biomedical Informatics Research
 * projects: Drug-drug interactions, drug epidemiology studies
 * interested use cases: proteins -> drugs, drug-drug-events
 
-[Chunlei Wu](http://www.scripps.edu/research/faculty/cwu) @ Scripps Research Institute
+[Chunlei Wu](http://www.scripps.edu/research/faculty/cwu) Associate Prof of molecular medicine@ Scripps Research Institute
 * expertise: crowd-sourcing, linked data, genomics, data science, Python hacking, Web dev. 
 * projects: [BioGPS](http://biogps.org)  [MyGene.info](http://mygene.info)
 
