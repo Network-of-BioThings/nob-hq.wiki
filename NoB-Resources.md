@@ -67,6 +67,15 @@
 **[SciCrunch](http://scicrunch.org)** is a cooperative data platform which provides access to more than 200 federated resources and provides communities the ability to configure customized search and discovery portals. 
 * contact: [Jeffrey Grethe](https://www.linkedin.com/in/jgrethe), Trish Whetzel
 
+**[WikiPathways](http://wikipathways.org)** is a community-curated database of biological pathways. Pathway information is captured as human readable diagrams which are drawn and annotated with standard database identifiers, ontology terms and pubmed references. The data is available as XML and SVG, via REST web services, and, *of course*, as RDF and Linked Data.
+ * contact: 
+  * @Standford: Alexander Pico, Anders Riutta
+  * @Maastricht: Chris Evelo, Martina Summer-Kutmon
+ * [REST API](http://wikipathways.org/index.php/Help:WikiPathways_Webservice/API)
+ * [Vocabularies](http://vocabularies.wikipathways.org/)
+ * [SPARQL Endpoint](http://sparql.wikipathways.org/)
+ * [Example SPARQL Queries](http://wikipathways.org/index.php/Help:WikiPathways_Sparql_queries)  
+
 ### Additional Materials
 * [Tutorial material](https://www.dropbox.com/s/p6fqtz10kav95bi/DisGeNET-Release2014-Presentation-NoB-Hackathon-Maastricht-26-27April.pdf)
 * contact: 
