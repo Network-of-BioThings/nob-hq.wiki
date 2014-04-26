@@ -1,3 +1,5 @@
+Link: https://docs.google.com/document/d/1bcaPqvQeKTtADkyDyOHC9FPbid4Rarb2VPXY3DtHo8o/edit?usp=sharing
+
 People:
 * Chunlei Wu - Scripps
 * Benjamin Ainscough - WashU
