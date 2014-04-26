@@ -1,11 +1,12 @@
 Network of BioThings Use cases to be filled in by participants!  Note that the projects that have a proposer labeled "**_in absentia_**" are free to be claimed by anyone at the hackathon!
 
-EDITING moved to here!
+#EDITING moved to Google Drive!
 drive version of this is here: [NoB use cases](https://docs.google.com/document/d/1dZlgX7EpCoOB11wUEboGQQfMfdymZim_8-nnXieVOx8/edit#heading=h.1k8v4m364mjo)
 
 
 
 
+# For the moment, do NOT edit below...
 
 ### Identification and visualization of subnetworks of genes that are expressed and co-regulated
 * description: [post](https://groups.google.com/d/msg/network-of-biothings/J18IXD8g0fM/qeymnKijoEgJ) 
