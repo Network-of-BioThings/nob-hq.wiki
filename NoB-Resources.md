@@ -33,7 +33,7 @@
 **[WikiPathways](http://wikipathways.org)** is a community-curated database of biological pathways. Pathway information is captured as human readable diagrams which are drawn and annotated with standard database identifiers, ontology terms and pubmed references. The data is available as XML and SVG, via REST web services, and, *of course*, as RDF and Linked Data.
  * contact: 
   * @Standford: Alexander Pico, Anders Riutta
-  * @Maastricht: Chris Evelo, Tina Summer-Kutmon
+  * @Maastricht: Chris Evelo, Martina Summer-Kutmon
  * [REST API](http://wikipathways.org/index.php/Help:WikiPathways_Webservice/API)
  * [Vocabularies](http://vocabularies.wikipathways.org/)
  * [SPARQL Endpoint](http://sparql.wikipathways.org/)
