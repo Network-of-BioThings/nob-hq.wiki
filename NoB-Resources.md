@@ -29,6 +29,9 @@
 * contact:
   * Venkat Malladi
 
+**[Knowledge Explorer (KE) / IO Informatics](http://www.io-informatics.com)** provides a "KE Personal" tool for user interactive, data-driven, ontology / terminology aligned RDF creation, visualization and query. Visual tool generates editable SPARQL directly from networks. Connects directly to NCBO BioPortal(current - April 2014 API) and LOD resources (inc. Open PHACTS, Bio2RDF, ...) via API and / or SPARQL endpoints. Apply for iterative data modeling in interaction Subject Matter Experts. Automate transformation of csv, tsv, xml, xls, (...) resources to well-formed RDF. :ublish mappers, scripts, rules to pipelines (Knime, PLP) for scale-up via command line processing. KE "Pro" version supports direct publication to semantic databases, inference, scale-up (Franz AllegroGraph, Oracle Spatial, OpenLink Virtuoso, [Cray Urika currently in QA]).
+* contact: Robert Stanley, IO Informatics (https://www.linkedin.com/pub/robert-stanley/3/b54/137‎) 
+
 **[Monarch](http://monarchinitiative.org/page/services)**  provides tools that will use semantics and statistical models to support navigating through multi-scale spatial and temporal phenotypes across in vivo and in vitro model systems in the context of genetic and genomic data.
 * contact: Chris Mungall
 
@@ -41,6 +44,10 @@
 * contact:
    * Dexter Pratt
 
+**[Neuroscience Information Framework](http://neuinfo.org)** is a dynamic data discovery index of more than 200 federated resources with an associated semantic framework. NIF provides data services for search and exploration and terminology services to annotate text.
+* contact: [Jeffrey Grethe](https://www.linkedin.com/in/jgrethe)
+* [REST API](http://nif-services.neuinfo.org/servicesv1/) 
+
 **[Open PHACTS](http://openphacts.org)** is a Europe based IMI project that developed a semantic web based resource that combines resources like CHEMBL, UniProt, DisGeNET and WikiPathways and allowed mapping between these using a BridgeDb based identifier mapping system (extended to work with URI's, closely working with identifiers.org), a ConceptWiki based identity resolution service and a chemistry resolution service. Open PHACTS can be queried through an API that submits predeveloped complex SPARQL queries.
 **[WikiPathways](http://wikipathways.org)** is a community-curated database of biological pathways. Pathway information is captured as human readable diagrams which are drawn and annotated with standard database identifiers, ontology terms and pubmed references. The data is available as XML and SVG, via REST web services, and, *of course*, as RDF and Linked Data.
  * contact: 
@@ -52,14 +59,12 @@
  * [Example SPARQL Queries](http://wikipathways.org/index.php/Help:WikiPathways_Sparql_queries)  
 
 
+### Additional Materials
 * [Tutorial material](https://www.dropbox.com/s/p6fqtz10kav95bi/DisGeNET-Release2014-Presentation-NoB-Hackathon-Maastricht-26-27April.pdf)
 * contact: 
   * browser and plugin: Janet Piñero
   * Linked Data: Núria Queralt Rosinach
 
-**[Neuroscience Information Framework](http://neuinfo.org)** is a dynamic data discovery index of more than 200 federated resources with an associated semantic framework. NIF provides data services for search and exploration and terminology services to annotate text.
-* contact: [Jeffrey Grethe](https://www.linkedin.com/in/jgrethe)
-* [REST API](http://nif-services.neuinfo.org/servicesv1/) 
 
 **[SciCrunch](http://scicrunch.org)** is a cooperative data platform which provides  access to more than 200 federated resources and provides communities the ability to configure customized search and discovery portals. 
 * contact: [Jeffrey Grethe](https://www.linkedin.com/in/jgrethe), Trish Whetzel
@@ -68,5 +73,3 @@
 * contact: Trish Whetzel
 * [Search and Discovery Portal](http://scicrunch.org/dknet) 
 
-**[Knowledge Explorer (KE) / IO Informatics](http://www.io-informatics.com)** provides a "KE Personal" tool for user interactive, data-driven, ontology / terminology aligned RDF creation, visualization and query. Visual tool generates editable SPARQL directly from networks. Connects directly to NCBO BioPortal(current - April 2014 API) and LOD resources (inc. Open PHACTS, Bio2RDF, ...) via API and / or SPARQL endpoints. Apply for iterative data modeling in interaction Subject Matter Experts. Automate transformation of csv, tsv, xml, xls, (...) resources to well-formed RDF. :ublish mappers, scripts, rules to pipelines (Knime, PLP) for scale-up via command line processing. KE "Pro" version supports direct publication to semantic databases, inference, scale-up (Franz AllegroGraph, Oracle Spatial, OpenLink Virtuoso, [Cray Urika currently in QA]).
-* contact: Robert Stanley, IO Informatics (https://www.linkedin.com/pub/robert-stanley/3/b54/137‎) 
