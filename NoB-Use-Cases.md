@@ -42,8 +42,10 @@ Network of BioThings Use cases to be filled in by participants!  Note that the p
 * proposer: Ben Good
 
 ### Stable, fast, accurate text mining Web service for extracting gene-gene interactions from text.
-* description: **Input**: abstract-length text **Output**: a network of interactions **example use** [Factoid](http://factoid.baderlab.org/)
-* proposer: Gary Bader (_in absentia_) 
+* description: **Input**: abstract-length text **Output**: a network of interactions 
+* **example use** [Factoid](http://factoid.baderlab.org/)
+* **example use** Convert the text in [pmid:7600582](http://www.ncbi.nlm.nih.gov/pubmed/7600582) into a BioPax pathway that might be visualized like this: ![image of pathway](https://s3.amazonaws.com/uploads.hipchat.com/107169/793767/jK0r1UBiWWEQHoZ/test_result_pubXref_7600582_21.jpg)
+* proposer: Emek Demir, Augustin Luna, Gary Bader (_in absentia_) 
 
 ### Network-based identification of medical devices linked to adverse events
 * description: Analyze the NoB and make a list of medical devices that are associated with adverse events, and sort them for further review
