@@ -42,6 +42,8 @@
 **[Open PHACTS](http://openphacts.org)** is a Europe based IMI project that developed a semantic web based resource that combines resources like CHEMBL, UniProt, DisGeNET and WikiPathways and allowed mapping between these using a BridgeDb based identifier mapping system (extended to work with URI's, closely working with identifiers.org), a ConceptWiki based identity resolution service and a chemistry resolution service. Open PHACTS can be queried through an API that submits predeveloped complex SPARQL queries.
 
 **[DisGeNET](http://ibi.imim.es/web/DisGeNET/v01/)** is a gene-disease database integrating gene-disease associations from several public, expert, curated data sources and text mining derived associations.  DisGeNET can be queried through a [web interface] (http://ibi.imim.es/web/DisGeNET/v01/search), by a plugin created for [Cytoscape](http://ibi.imim.es/web/DisGeNET/v01/download), by a [faceted browser](http://rdf.imim.es/fct/) or a [SPARQL endpoint](http://rdf.imim.es/sparql/)
+
+* [Tutorial material](https://www.dropbox.com/s/p6fqtz10kav95bi/DisGeNET-Release2014-Presentation-NoB-Hackathon-Maastricht-26-27April.pdf)
 * contact: 
   * browser and plugin: Janet Piñero
   * Linked Data: Núria Queralt Rosinach
