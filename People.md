@@ -21,3 +21,7 @@
 [Manuel Salvadores](http://msalvadores.me), Software Engineer @ NCBO/Stanford 
 * expertise: RDF, SPARQL, BioPortal
 * projects: NCBO, BioPortal, 4store
+
+[Paul Alexander](http://github.com/palexander), Software Engineer, NCBO @ Stanford
+* expertise: software engineering, UMLS, REST APIs, Ruby, Python, Java
+* projects: [NCBO BioPortal](http://bioportal.bioontology.org)
