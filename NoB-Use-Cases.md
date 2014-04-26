@@ -76,3 +76,7 @@ Network of BioThings Use cases to be filled in by participants!  Note that the p
 * description: Mapping interactions from standard pathway description languages.
 * progress : https://drive.google.com/?tab=mo&authuser=0#folders/0BzT8IiFDIm5DRDRPWC1UeG1Zdm8
 * proposer : Anwesha Bohler
+
+### Link diseases and pathways
+We use disgenet, wikipathways(human) and bridge db. To determine for each pathway the enriched diseases and other way round. 
+ 
