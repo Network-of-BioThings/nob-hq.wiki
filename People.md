@@ -9,3 +9,7 @@
 [Anders Riutta](http://wikipathways.org/index.php/Development#Anders_Riutta), Software Engineer @ Gladstone Institutes
 * expertise: data science, linked open data/semantic web, systems biology
 * projects: [WikiPathways](http://wikipathways.org), [pathvisiojs](https://github.com/wikipathways/pathvisiojs/)
+
+[Alexander Pico](http://gladstoneinstitutes.org/scientist/pico), Associate Director of Bioinformatics @ Gladstone Institutes
+* expertise: crowdsourcing, bioinformatics, network biology, protein structure
+* projects: [WikiPathways](http://wikipathways.org), [BridgeDb](http://bridgedb.org), [Cytoscape](http://cytoscape.org)
