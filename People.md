@@ -48,3 +48,7 @@ Yen Low, Postdoc, Stanford Biomedical Informatics Research
 [Chunlei Wu](http://www.scripps.edu/research/faculty/cwu) @ Scripps Research Institute
 * expertise: crowd-sourcing, linked data, genomics, data science, Python hacking, Web dev. 
 * projects: [BioGPS](http://biogps.org)  [MyGene.info](http://mygene.info)
+
+[Maeoll Kim](http://www.bio.sdsu.edu/pub/andy/Students.html), Graduate Student @ Bohonak Lab/SDSU
+* expertise: network admin, biology, shell scripting, Python, C/C++, Java, bioinformatics
+* projects: Isolation by Resistance Desktop Port
