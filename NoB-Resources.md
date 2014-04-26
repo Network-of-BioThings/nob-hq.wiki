@@ -64,6 +64,12 @@
  * [SPARQL Endpoint](http://sparql.wikipathways.org/)
  * [Example SPARQL Queries](http://wikipathways.org/index.php/Help:WikiPathways_Sparql_queries)  
 
+**[Reactome](http://www.reactome.org)**  is a manually curated open-source open-data resource of human pathways and reactions. The data model has been extended to support annotation of disease processes due to infectious agents and to mutation. Reactome data is available as XML, BioPAX, SBML, SBGN, MySQL dump, flat files, via REST web services.
+ * contact: 
+  * @reactome: Robin Haw 
+ * [REST API](http://reactomews.oicr.on.ca:8080/ReactomeRESTfulAPI/ReactomeRESTFulAPI.html)
+ * [Download Data Page] (http://www.reactome.org/download/index.html)
+
 **[SciCrunch](http://scicrunch.org)** is a cooperative data platform which provides access to more than 200 federated resources and provides communities the ability to configure customized search and discovery portals. 
 * contact: [Jeffrey Grethe](https://www.linkedin.com/in/jgrethe), Trish Whetzel
 
