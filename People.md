@@ -6,6 +6,10 @@
 * expertise: crowdsourcing, bioinformatics, genomics
 * projects: Gene Wiki, BioGPS
 
+[Benjamin Good](http://sulab.org/the-team/benjamin-good/), Staff Scientist @ Scripps Research Institute
+* expertise: crowdsourcing, java, semantic web, games
+* projects: Gene Wiki, genegames.org
+
 [Anders Riutta](http://wikipathways.org/index.php/Development#Anders_Riutta), Software Engineer @ Gladstone Institutes
 * expertise: data science, linked open data/semantic web, systems biology
 * projects: [WikiPathways](http://wikipathways.org), [pathvisiojs](https://github.com/wikipathways/pathvisiojs/)
@@ -19,8 +23,8 @@
 * projects: ENCODE
 
 [Manuel Salvadores](http://msalvadores.me), Software Engineer @ NCBO/Stanford 
-* expertise: software engineering, RDF, SPARQL, Linked Data
-* projects: [NCBO BioPortal](http://bioportal.bioontology.org), [4store](http://4store.org/)
+* expertise: RDF, SPARQL, BioPortal
+* projects: NCBO, BioPortal, 4store
 
 [Paul Alexander](http://github.com/palexander), Software Engineer, NCBO @ Stanford
 * expertise: software engineering, UMLS, REST APIs, Ruby, Python, Java
