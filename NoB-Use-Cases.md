@@ -1,7 +1,7 @@
 Network of BioThings Use cases to be filled in by participants!  Note that the projects that have a proposer labeled "**_in absentia_**" are free to be claimed by anyone at the hackathon!
 
 EDITING moved to here!
-drive version of this is here: [NoB use case](https://docs.google.com/document/d/1dZlgX7EpCoOB11wUEboGQQfMfdymZim_8-nnXieVOx8/edit#heading=h.1k8v4m364mjo)
+drive version of this is here: [NoB use cases](https://docs.google.com/document/d/1dZlgX7EpCoOB11wUEboGQQfMfdymZim_8-nnXieVOx8/edit#heading=h.1k8v4m364mjo)
 
 
 
