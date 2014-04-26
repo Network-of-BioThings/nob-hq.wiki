@@ -72,10 +72,10 @@ Network of BioThings Use cases to be filled in by participants!  Note that the p
    * Evaluate different measures of precision and recall (for example, semantic similarity vs. all-or-nothing evaluation) for effects on training and evaluation.
 * proposer: Mike Bada, Kevin Livingston
 
-### Bio molecular Ontology
-* description: Mapping interactions from standard pathway description languages.
+### Pathway Interaction Palette
+* description: Identify basic interaction types needed for Wikipathways to describe biological pathways for defining a new palette for drawing biological interactions. Mapping interactions to other standard pathway description languages.
 * progress : https://drive.google.com/?tab=mo&authuser=0#folders/0BzT8IiFDIm5DRDRPWC1UeG1Zdm8
-* proposer : Anwesha Bohler
+* proposer : Anwesha Bohler and Martina Kutmon.
 
 ### Link diseases and pathways
 We use disgenet, wikipathways(human) and bridge db. To determine for each pathway the enriched diseases and other way round. 
