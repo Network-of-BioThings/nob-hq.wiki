@@ -1,7 +1,9 @@
 The Network of BioThings Consortium aims to develop a comprehensive, up-to-date integrated knowledge base of biological objects. This open initiative is inspired by a [blog post](http://sulab.org/2013/12/the-network-of-biothings/) by Andrew Su. Our consortium will tackle fundamental issues with creating and using this integrated network. Feel free to join our [mailing list](https://groups.google.com/forum/#!forum/network-of-biothings) to learn more.
 
+* [People](https://github.com/Network-of-BioThings/nob-hq/wiki/People)
 * [Relevant Resources](https://github.com/Network-of-BioThings/nob-hq/wiki/NoB-Resources)
 * [Use Cases](https://github.com/Network-of-BioThings/nob-hq/wiki/NoB-Use-Cases)
+* [Tutorials](https://github.com/Network-of-BioThings/nob-hq/wiki/NoB-Hackathon-Tutorials)
 
 ## Events
 * [The 1st NoB Hackathon](https://github.com/Network-of-BioThings/nob-hq/wiki/1st-Network-of-BioThings-Hackathon) - April 26-27, 2014
