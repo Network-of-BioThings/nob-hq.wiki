@@ -81,8 +81,8 @@ Network of BioThings Use cases to be filled in by participants!  Note that the p
 We use disgenet, wikipathways(human) and bridge db. To determine for each pathway the enriched diseases and other way round. 
  
 ### Nanoparticle corona proteins to biothings
-Proposers: Cristian Munteanu, Bart Smeets.
-https://www.dropbox.com/s/s0yzsi75sdevdd1/Ht_CRM.pptx
+* Proposers: Cristian Munteanu, Bart Smeets
+* https://www.dropbox.com/s/s0yzsi75sdevdd1/Ht_CRM.pptx
 
 ###Integration of genetic variation in gene-disease interaction 
 
