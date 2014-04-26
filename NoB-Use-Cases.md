@@ -71,3 +71,8 @@ Network of BioThings Use cases to be filled in by participants!  Note that the p
    * Learning patterns from training data
    * Evaluate different measures of precision and recall (for example, semantic similarity vs. all-or-nothing evaluation) for effects on training and evaluation.
 * proposer: Mike Bada, Kevin Livingston
+
+### Bio molecular Ontology
+* description: Mapping interactions from standard pathway description languages.
+* progress : https://drive.google.com/?tab=mo&authuser=0#folders/0BzT8IiFDIm5DRDRPWC1UeG1Zdm8
+* proposer : Anwesha Bohler
