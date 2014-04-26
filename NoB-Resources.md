@@ -20,6 +20,7 @@
  * [Database files](http://www.bridgedb.org/data/gene_database/)
 
 **[CRAFT](http://bionlp-corpora.sourceforge.net/CRAFT/)**  The Colorado Richly Annotated Full-Text (CRAFT) Corpus is a collection of 97 (67 currently publicly available) full-length, open-access biomedical journal articles that have been annotated both semantically and syntactically. CRAFT identifies all (nearly) mentions (approx. 100,000 in the 67 articles) of (nearly) all concepts from eight prominent biomedical ontologies and terminologies: the Cell Type Ontology, the Chemical Entities of Biological Interest ontology, the NCBI Taxonomy, the Protein Ontology, the Sequence Ontology, and the three subontologies of the Gene Ontology.
+ * [Example annotated CRAFT article](http://compbio.ucdenver.edu/Craft/index.xhtml#/12925238)
  * contact: @University of Colorado: Mike Bada
 
 **[Monarch](http://monarchinitiative.org/page/services)**  provides tools that will use semantics and statistical models to support navigating through multi-scale spatial and temporal phenotypes across in vivo and in vitro model systems in the context of genetic and genomic data.
