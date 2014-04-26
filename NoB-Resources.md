@@ -1,8 +1,10 @@
+### Lead Resource
 **[NCBO BioPortal](http://bioportal.bioontology.org)** is a repository of over 350 biomedical ontologies, and provides services to annotate text with ontology terms, and ontology-based data exploration
 * contact: Manuel Salvadores, Paul Alexander
 * [REST API](http://data.bioontology.org/documentation) 
 * [SPARQL](http://www.bioontology.org/wiki/index.php/SPARQL_BioPortal)
 
+### Participant Resources
 **[Bio2RDF](http://bio2rdf.org)** is an open-source project that uses Semantic Web technologies to build and provide the largest network of Linked Data for the Life Sciences. Bio2RDF defines a set of simple conventions to create RDF(S) compatible Linked Data from a diverse set of heterogeneously formatted sources obtained from multiple data providers.
 * contact: Michel Dumontier
 * [wiki](https://github.com/bio2rdf/bio2rdf-scripts/wiki)
@@ -24,6 +26,10 @@
  * contact: @University of Colorado: Mike Bada
 
 **[DisGeNET](http://ibi.imim.es/web/DisGeNET/v01/)** is a gene-disease database integrating gene-disease associations from several public, expert, curated data sources and text mining derived associations.  DisGeNET can be queried through a [web interface] (http://ibi.imim.es/web/DisGeNET/v01/search), by a plugin created for [Cytoscape](http://ibi.imim.es/web/DisGeNET/v01/download), by a [faceted browser](http://rdf.imim.es/fct/) or a [SPARQL endpoint](http://rdf.imim.es/sparql/)
+
+**[dkNET](http://dknet.org)** is a SciCrunch community portal that aims to provide seamless access to large pools of data relevant to the mission of the National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK) 
+* contact: Trish Whetzel
+* [Search and Discovery Portal](http://scicrunch.org/dknet) 
 
 **[ENCODE](https://www.encodedcc.org/)** a comprehensive parts list of functional elements in the human genome, including elements that act at the protein and RNA levels, and regulatory elements that control cells and circumstances in which a gene is active. 
 * contact:
@@ -58,6 +64,8 @@
  * [SPARQL Endpoint](http://sparql.wikipathways.org/)
  * [Example SPARQL Queries](http://wikipathways.org/index.php/Help:WikiPathways_Sparql_queries)  
 
+**[SciCrunch](http://scicrunch.org)** is a cooperative data platform which provides access to more than 200 federated resources and provides communities the ability to configure customized search and discovery portals. 
+* contact: [Jeffrey Grethe](https://www.linkedin.com/in/jgrethe), Trish Whetzel
 
 ### Additional Materials
 * [Tutorial material](https://www.dropbox.com/s/p6fqtz10kav95bi/DisGeNET-Release2014-Presentation-NoB-Hackathon-Maastricht-26-27April.pdf)
@@ -66,10 +74,6 @@
   * Linked Data: Núria Queralt Rosinach
 
 
-**[SciCrunch](http://scicrunch.org)** is a cooperative data platform which provides  access to more than 200 federated resources and provides communities the ability to configure customized search and discovery portals. 
-* contact: [Jeffrey Grethe](https://www.linkedin.com/in/jgrethe), Trish Whetzel
 
-**[dkNET](http://dknet.org)** is a SciCrunch community portal that aims to provide seamless access to large pools of data relevant to the mission of the National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK) 
-* contact: Trish Whetzel
-* [Search and Discovery Portal](http://scicrunch.org/dknet) 
+
 
