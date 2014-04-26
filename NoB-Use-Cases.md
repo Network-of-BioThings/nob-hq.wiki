@@ -73,7 +73,7 @@ Network of BioThings Use cases to be filled in by participants!  Note that the p
 * proposer: Mike Bada, Kevin Livingston
 
 ### Pathway Interaction Palette
-* description: Identify basic interaction types needed for Wikipathways to describe biological pathways for defining a new palette for drawing biological interactions. Mapping interactions to other standard pathway description languages.
+* description: Identify basic interaction types needed for Wikipathways to describe biological pathways. We  started defining a new palette for drawing biological interactions in PathVisio/Wikipathways by choosing basic interaction types and mapping them to interactions in other standard pathway description languages.
 * progress : https://drive.google.com/?tab=mo&authuser=0#folders/0BzT8IiFDIm5DRDRPWC1UeG1Zdm8
 * proposer : Anwesha Bohler and Martina Kutmon.
 
