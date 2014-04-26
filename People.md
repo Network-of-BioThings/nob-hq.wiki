@@ -64,3 +64,7 @@ Yen Low, Postdoc, Stanford Biomedical Informatics Research
 [Ben Ainscough](http://www.linkedin.com/pub/ben-ainscough/59/47b/b59), Graduate Student @ Mardis/Griffith Lab @ The Genome Institute at WashU
 * expertise: bioinformatics, genomics, perl, python, Java, C++
 * projects: cancer genomics, translational research
+
+[Kevin Livingston](http://compbio.ucdenver.edu/Hunter_lab/Livingston/), Postdoc  @ University of Colorado Computational Bioscience Program
+* expertise: knowledge representation and reasoning, natural language processing, ontology, semantic web
+* projects: KaBOB (Knowledge Base of Biomedicine), Biomedical NLP, ...
