@@ -68,3 +68,5 @@
 * contact: Trish Whetzel
 * [Search and Discovery Portal](http://scicrunch.org/dknet) 
 
+**[Knowledge Explorer (KE) / IO Informatics](http://www.io-informatics.com)** provides a "KE Personal" tool for user interactive, data-driven, ontology / terminology aligned RDF creation, visualization and query. Visual tool generates editable SPARQL directly from networks. Connects directly to NCBO BioPortal(current - April 2014 API) and LOD resources (inc. Open PHACTS, Bio2RDF, ...) via API and / or SPARQL endpoints. Apply for iterative data modeling in interaction Subject Matter Experts. Automate transformation of csv, tsv, xml, xls, (...) resources to well-formed RDF. :ublish mappers, scripts, rules to pipelines (Knime, PLP) for scale-up via command line processing. KE "Pro" version supports direct publication to semantic databases, inference, scale-up (Franz AllegroGraph, Oracle Spatial, OpenLink Virtuoso, [Cray Urika currently in QA]).
+* contact: Robert Stanley, IO Informatics (https://www.linkedin.com/pub/robert-stanley/3/b54/137‎) 
