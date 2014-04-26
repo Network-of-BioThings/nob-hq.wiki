@@ -8,3 +8,5 @@ People:
 
 Gold standard catalogue of SNPs - dbSNP, COSMIC, already exist. Although how do we functional categorize these SNPs.
 
+Aggregators: SNP Logic
+
