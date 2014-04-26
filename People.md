@@ -57,6 +57,10 @@ Yen Low, Postdoc, Stanford Biomedical Informatics Research
 * expertise: neuroscience, bioinformatics, data science, linked data, semantic web, bioinformatics
 * projects: [Neuroscience Information Framework](http://neuinfo.org), [SciCrunch](http://scicrunch.org), [NIDDK Information Network](http://dknet.org), [Monarch Initiative](http://monarchinitiative.org)
 
+[Robin Haw](http://ca.linkedin.com/in/robinhaw), Scientific Associate and Outreach Coordinator @ Reactome, Ontario Institute for Cancer Research.
+* expertise: microbiologist, geneticist, genomics, proteomics, data curation
+* projects: [Reactome] (http://www.reactome.org)
+
 [Ben Ainscough](http://www.linkedin.com/pub/ben-ainscough/59/47b/b59), Graduate Student @ Mardis/Griffith Lab @ The Genome Institute at WashU
 * expertise: bioinformatics, genomics, perl, python, Java, C++
 * projects: cancer genomics, translational research
