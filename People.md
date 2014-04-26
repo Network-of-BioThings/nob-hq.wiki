@@ -13,3 +13,7 @@
 [Alexander Pico](http://gladstoneinstitutes.org/scientist/pico), Associate Director of Bioinformatics @ Gladstone Institutes
 * expertise: crowdsourcing, bioinformatics, network biology, protein structure
 * projects: [WikiPathways](http://wikipathways.org), [BridgeDb](http://bridgedb.org), [Cytoscape](http://cytoscape.org)
+
+[Venkat Malladi](http://cherrylab.stanford.edu/people/ENCODE-staff.html), Data Wrangler @ Stanford
+* expertise: data modeling, ontologies, genomics, bioinformatics
+* projects: ENCODE
