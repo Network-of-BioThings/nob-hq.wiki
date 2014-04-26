@@ -1,5 +1,9 @@
-1. Bio2RDF - Michel Dumontier
- * people interested in this tutorial:
+### 1. Bio2RDF - Michel Dumontier
+ * people interested in this tutorial: Alex Pico, 
  
-2. RDF and SPARQL - Manuel Salvadores
+### 2. RDF and SPARQL - Manuel Salvadores
+ * people interested in this tutorial:
+
+### 3. WikiPathways - Alex Pico
+Finding and editing pathways, and programmatic access to pathway data,
  * people interested in this tutorial:
