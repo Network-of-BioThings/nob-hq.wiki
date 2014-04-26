@@ -86,6 +86,9 @@
  * [SPARQL Endpoint](http://sparql.wikipathways.org/)
  * [Example SPARQL Queries](http://wikipathways.org/index.php/Help:WikiPathways_Sparql_queries)  
 
+**[Rhizi](http://rhizi-demo.herokuapp.com/) 
+A online collaborative document for inputting and exploring graphs
+* contact: [Dor Garbash](dor.garbash@gmail.com)
 
 
 
