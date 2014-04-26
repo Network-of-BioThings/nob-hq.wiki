@@ -68,3 +68,7 @@ Yen Low, Postdoc, Stanford Biomedical Informatics Research
 [Kevin Livingston](http://compbio.ucdenver.edu/Hunter_lab/Livingston/), Postdoc  @ University of Colorado Computational Bioscience Program
 * expertise: knowledge representation and reasoning, natural language processing, ontology, semantic web
 * projects: KaBOB (Knowledge Base of Biomedicine), Biomedical NLP, ...
+
+Jack Park
+* expertise: collaboraboration software development, knowledge rep and reasoning, NLP, ontology, topic maps
+* projects: knowledge gardens, [SolrSherlock](http://debategraph.org/SolrSherlock)
