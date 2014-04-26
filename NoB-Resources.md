@@ -23,6 +23,12 @@
  * [Example annotated CRAFT article](http://compbio.ucdenver.edu/Craft/index.xhtml#/12925238)
  * contact: @University of Colorado: Mike Bada
 
+**[DisGeNET](http://ibi.imim.es/web/DisGeNET/v01/)** is a gene-disease database integrating gene-disease associations from several public, expert, curated data sources and text mining derived associations.  DisGeNET can be queried through a [web interface] (http://ibi.imim.es/web/DisGeNET/v01/search), by a plugin created for [Cytoscape](http://ibi.imim.es/web/DisGeNET/v01/download), by a [faceted browser](http://rdf.imim.es/fct/) or a [SPARQL endpoint](http://rdf.imim.es/sparql/)
+
+**[ENCODE](https://www.encodedcc.org/)** a comprehensive parts list of functional elements in the human genome, including elements that act at the protein and RNA levels, and regulatory elements that control cells and circumstances in which a gene is active. 
+* contact:
+  * Venkat Malladi
+
 **[Monarch](http://monarchinitiative.org/page/services)**  provides tools that will use semantics and statistical models to support navigating through multi-scale spatial and temporal phenotypes across in vivo and in vitro model systems in the context of genetic and genomic data.
 * contact: Chris Mungall
 
@@ -31,6 +37,11 @@
 * [interactive API](http://mygene.info/v2/api) and [documentation](http://mygene.info/#documentation)
 * [Python client](https://pypi.python.org/pypi/mygene/)
 
+**[NDEx](http://www.ndexbio.org)** open-source REST server platform enabling sharing, storing, accessing, and publishing biological networks in multiple formats. Public website based on the NDEx platform in beta. Mission to enable applications based on the NDEx server platform.
+* contact:
+   * Dexter Pratt
+
+**[Open PHACTS](http://openphacts.org)** is a Europe based IMI project that developed a semantic web based resource that combines resources like CHEMBL, UniProt, DisGeNET and WikiPathways and allowed mapping between these using a BridgeDb based identifier mapping system (extended to work with URI's, closely working with identifiers.org), a ConceptWiki based identity resolution service and a chemistry resolution service. Open PHACTS can be queried through an API that submits predeveloped complex SPARQL queries.
 **[WikiPathways](http://wikipathways.org)** is a community-curated database of biological pathways. Pathway information is captured as human readable diagrams which are drawn and annotated with standard database identifiers, ontology terms and pubmed references. The data is available as XML and SVG, via REST web services, and, *of course*, as RDF and Linked Data.
  * contact: 
   * @Standford: Alexander Pico, Anders Riutta
@@ -39,20 +50,11 @@
  * [Vocabularies](http://vocabularies.wikipathways.org/)
  * [SPARQL Endpoint](http://sparql.wikipathways.org/)
  * [Example SPARQL Queries](http://wikipathways.org/index.php/Help:WikiPathways_Sparql_queries)  
- 
-**[Open PHACTS](http://openphacts.org)** is a Europe based IMI project that developed a semantic web based resource that combines resources like CHEMBL, UniProt, DisGeNET and WikiPathways and allowed mapping between these using a BridgeDb based identifier mapping system (extended to work with URI's, closely working with identifiers.org), a ConceptWiki based identity resolution service and a chemistry resolution service. Open PHACTS can be queried through an API that submits predeveloped complex SPARQL queries.
 
-**[DisGeNET](http://ibi.imim.es/web/DisGeNET/v01/)** is a gene-disease database integrating gene-disease associations from several public, expert, curated data sources and text mining derived associations.  DisGeNET can be queried through a [web interface] (http://ibi.imim.es/web/DisGeNET/v01/search), by a plugin created for [Cytoscape](http://ibi.imim.es/web/DisGeNET/v01/download), by a [faceted browser](http://rdf.imim.es/fct/) or a [SPARQL endpoint](http://rdf.imim.es/sparql/)
 
 * [Tutorial material](https://www.dropbox.com/s/p6fqtz10kav95bi/DisGeNET-Release2014-Presentation-NoB-Hackathon-Maastricht-26-27April.pdf)
 * contact: 
   * browser and plugin: Janet Piñero
   * Linked Data: Núria Queralt Rosinach
 
-**[ENCODE](https://www.encodedcc.org/)** a comprehensive parts list of functional elements in the human genome, including elements that act at the protein and RNA levels, and regulatory elements that control cells and circumstances in which a gene is active. 
-* contact:
-  * Venkat Malladi
 
-**[NDEx](http://www.ndexbio.org)** open-source REST server platform enabling sharing, storing, accessing, and publishing biological networks in multiple formats. Public website based on the NDEx platform in beta. Mission to enable applications based on the NDEx server platform.
-* contact:
-   * Dexter Pratt
