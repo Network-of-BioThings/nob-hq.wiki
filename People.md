@@ -25,3 +25,7 @@
 [Paul Alexander](http://github.com/palexander), Software Engineer, NCBO @ Stanford
 * expertise: software engineering, UMLS, REST APIs, Ruby, Python, Java
 * projects: [NCBO BioPortal](http://bioportal.bioontology.org)
+
+[Nikhil R Podduturi](http://cherrylab.stanford.edu/people/ENCODE-staff.html), Research Engineer @ Stanford
+* expertise: ontologies, genomics, bioinformatics, GPGPU, Java, C/C++, CUDA, Python etc
+* projects: ENCODE, SGD
