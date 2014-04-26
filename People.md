@@ -39,3 +39,8 @@
 
 [Sean Mooney](http://thebuck.org/mooneyLab/), Associate Prof and Dir of bioinformatics, Buck Institute (also Berkeley, USC, and Indiana U)
 * expertise: genetic variants, ontologies, bioinformatics, web development
+
+Yen Low, Postdoc, Stanford Biomedical Informatics Research
+* expertise: cheminformatics, data mining, epidemiology, pharmacokinetics
+* projects: Drug-drug interactions, drug epidemiology studies
+* interested use cases: proteins -> drugs, drug-drug-events
