@@ -26,6 +26,10 @@
  * contact: @University of Colorado: Mike Bada
 
 **[DisGeNET](http://ibi.imim.es/web/DisGeNET/v01/)** is a gene-disease database integrating gene-disease associations from several public, expert, curated data sources and text mining derived associations.  DisGeNET can be queried through a [web interface] (http://ibi.imim.es/web/DisGeNET/v01/search), by a plugin created for [Cytoscape](http://ibi.imim.es/web/DisGeNET/v01/download), by a [faceted browser](http://rdf.imim.es/fct/) or a [SPARQL endpoint](http://rdf.imim.es/sparql/)
+* [Tutorial material](https://www.dropbox.com/s/p6fqtz10kav95bi/DisGeNET-Release2014-Presentation-NoB-Hackathon-Maastricht-26-27April.pdf)
+* contact: 
+  * browser and plugin: Janet Piñero
+  * Linked Data: Núria Queralt Rosinach
 
 **[dkNET](http://dknet.org)** is a SciCrunch community portal that aims to provide seamless access to large pools of data relevant to the mission of the National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK) 
 * contact: Trish Whetzel
@@ -82,11 +86,6 @@
  * [SPARQL Endpoint](http://sparql.wikipathways.org/)
  * [Example SPARQL Queries](http://wikipathways.org/index.php/Help:WikiPathways_Sparql_queries)  
 
-### Additional Materials
-* [Tutorial material](https://www.dropbox.com/s/p6fqtz10kav95bi/DisGeNET-Release2014-Presentation-NoB-Hackathon-Maastricht-26-27April.pdf)
-* contact: 
-  * browser and plugin: Janet Piñero
-  * Linked Data: Núria Queralt Rosinach
 
 
 
