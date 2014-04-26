@@ -64,7 +64,7 @@
 **[SciCrunch](http://scicrunch.org)** is a cooperative data platform which provides  access to more than 200 federated resources and provides communities the ability to configure customized search and discovery portals. 
 * contact: [Jeffrey Grethe](https://www.linkedin.com/in/jgrethe), Trish Whetzel
 
-**[dkNET](http://dknet.org)is a SciCrunch community portal that aims to provide seamless access to large pools of data relevant to the mission of the National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK) 
+**[dkNET](http://dknet.org)** is a SciCrunch community portal that aims to provide seamless access to large pools of data relevant to the mission of the National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK) 
 * contact: Trish Whetzel
 * [Search and Discovery Portal](http://scicrunch.org/dknet) 
 
