@@ -13,7 +13,7 @@
 **[BridgeDb](http://bridgedb.org)** provides a framework for identifier mapping and annotation for genes, proteins, metabolites and drugs. The project includes default databases that cover dozens of species and over hundred major identifier and annotation datasources. BridgeDb is also hosted as a web service for REST queries.
  * contact: 
   * @Standford: Alexander Pico, Anders Riutta
-  * @Maastricht: Chris Evelo, Tina Summer-Kutmon 
+  * @Maastricht: Chris Evelo, Martina Summer-Kutmon 
  * [Web service](http://bridgedb.org/wiki/BridgeWebservice)
  * [Supported Species](http://webservice.bridgedb.org/contents)
  * [Supported Datasources](http://bridgedb.org/browser/trunk/org.bridgedb.bio/resources/org/bridgedb/bio/datasources.txt)
