@@ -44,6 +44,7 @@ Network of BioThings Use cases to be filled in by participants!  Note that the p
 ### Stable, fast, accurate text mining Web service for extracting gene-gene interactions from text.
 * description: **Input**: abstract-length text **Output**: a network of interactions 
 * **example use** [Factoid](http://factoid.baderlab.org/)
+* **example live service calls** [R code](https://s3.amazonaws.com/uploads.hipchat.com/107169/793767/ur9GfttqrLNrlkM/factoid_services_examples.R)
 * **example use** Convert the text in [pmid:7600582](http://www.ncbi.nlm.nih.gov/pubmed/7600582) into a [BioPax pathway] (https://s3.amazonaws.com/uploads.hipchat.com/107169/793767/kn8Rk550nMhqBTS/test_result_pubXref_7600582_21.owl) that might be visualized like this: ![image of pathway](https://s3.amazonaws.com/uploads.hipchat.com/107169/793767/jK0r1UBiWWEQHoZ/test_result_pubXref_7600582_21.jpg)
 * proposer: Emek Demir, Augustin Luna, Gary Bader (_in absentia_) 
 
