@@ -1,5 +1,7 @@
-Aims: 
+Aims:
+
 1. Given a hypothetical drug-disease association, propose a mechanism using known drug-gene and disease-gene interactions. Simplify and visualize the proposed pathway.
+
 2. Based on the proposed pathways, suggest new drug-disease associations as potential new indications for drugs.
 
 Methods:
