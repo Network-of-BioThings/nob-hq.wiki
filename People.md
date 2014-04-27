@@ -32,6 +32,10 @@
 * expertise: crowd-sourcing, linked data, genomics, data science, Python hacking, Web dev. 
 * projects: [BioGPS](http://biogps.org)  [MyGene.info](http://mygene.info)
 
+[Ivo Georgiev] (http://www.linkedin.com/in/ivogeorgiev/)
+* expertise: software engineering, embedded systems, bioinformatics, knowledge engineering
+* projects: neuromorphic computer vision, knowledge base for spinal cord injury and regeneration
+
 Jack Park
 * expertise: collaboraboration software development, knowledge rep and reasoning, NLP, ontology, topic maps
 * projects: knowledge gardens, [SolrSherlock](http://debategraph.org/SolrSherlock)
