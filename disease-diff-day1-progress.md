@@ -13,3 +13,8 @@ Resources:
 * WikiPathways
 * Bio2RDF
 
+Progress:
+* Defined data resources and information to be retrieved
+* Implemented queries to retrieved information from resources to be integrated together
+* Defined the JSON objects to be stored to be loaded into elasticsearch
+* Worked on defining the UI
