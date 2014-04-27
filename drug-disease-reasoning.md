@@ -9,5 +9,8 @@ Interrogate bio2rdf for drug-gene and disease-gene associations
 Exploit known protein-protein interactions (Intact) to expand genes possibly associated with drug of interest.
 Infer disease enriched by the genes associated with drug of interest.
 
-Progress:
-Sparql set up with CTD.
+1. Extract relevant data sources.
+
+2 Create a local sparql endpoint of collated data
+
+3. Visualize paths between drug-disease using relfinder.
