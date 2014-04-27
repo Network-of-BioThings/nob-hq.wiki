@@ -119,3 +119,8 @@ We would like to suggest also text-mining services that allow to further charact
 * This use-case provides a nice, constrained project for the Hackathon
 * Components:
 
+### Framework and formal model of multiscale phenotype
+* Proposers: Ivo Georgiev
+* Goal: Create a hierarchical framework for phenotype description on all physiological scales
+* Too big for a hackathon use case itself but many use cases can be extracted from it
+* Proposal [page](http://goo.gl/a7ld5q) - comments are most welcome!
