@@ -40,6 +40,9 @@ Jack Park
 * expertise: neuroscience, bioinformatics, data science, linked data, semantic web, bioinformatics
 * projects: [Neuroscience Information Framework](http://neuinfo.org), [SciCrunch](http://scicrunch.org), [NIDDK Information Network](http://dknet.org), [Monarch Initiative](http://monarchinitiative.org)
 
+[Joachim Baran](https://www.linkedin.com/profile/view?id=160591997), Postdoctoral Research Fellow @ Stanford University
+* expertise: bioinformatics, big data (and small data too), ontologies, Semantic Web, linked data
+
 [Kevin Livingston](http://compbio.ucdenver.edu/Hunter_lab/Livingston/), Postdoc  @ University of Colorado Computational Bioscience Program
 * expertise: knowledge representation and reasoning, natural language processing, ontology, semantic web
 * projects: KaBOB (Knowledge Base of Biomedicine), Biomedical NLP, ...
