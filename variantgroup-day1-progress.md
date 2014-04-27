@@ -4,5 +4,5 @@
 * All: Defined the structure of JSON document
 * Sean: Working on the data importing from dbSNP and MutDB (80% done)
 * Chris, Trish: 
-* Ben:
+* Ben: Working on adding the data from SNPedia
 * Chunlei: Working on data-indexing module and REST API module (50% done)
