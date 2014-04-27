@@ -34,7 +34,7 @@
 
 [Ivo Georgiev] (http://www.linkedin.com/in/ivogeorgiev/)
 * expertise: software engineering, embedded systems, bioinformatics, knowledge engineering
-* projects: neuromorphic computer vision, knowledge base for spinal cord injury and regeneration
+* projects: neuromorphic computer vision, knowledge base for spinal cord injury and regeneration, [multiscale phenotype] (http://goo.gl/a7ld5q)
 
 Jack Park
 * expertise: collaboraboration software development, knowledge rep and reasoning, NLP, ontology, topic maps
