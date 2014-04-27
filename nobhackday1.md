@@ -1,0 +1,5 @@
+each group should provide a summary of their progress.
+
+[variant-group](variantgroup-day1-progress)
+
+[pubmed-plus](pubmed-day1-progress)
