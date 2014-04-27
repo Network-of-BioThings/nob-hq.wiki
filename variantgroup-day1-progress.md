@@ -1,0 +1,8 @@
+* repo: https://github.com/Network-of-BioThings/myvariant.info
+
+* All: Enumerated a list of variants annotation resources
+* All: Defined the structure of JSON document
+* Sean: Working on the data importing from dbSNP and MutDB
+* Chris, Trish: 
+* Ben:
+* Chunlei: Working on data-indexing module and REST API module (50% done)
