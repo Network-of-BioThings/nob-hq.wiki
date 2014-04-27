@@ -7,3 +7,5 @@ each group should provide a summary of their progress.
 [disease-diff](disease-diff-day1-progress)
 
 [GettinCRAFTy](GettinCRAFTy-day1-progress)
+
+[drug-disease reasoning] (drug-disease-reasoning)
