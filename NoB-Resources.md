@@ -11,6 +11,7 @@
 * [Bio2RDF Release 2 Datasets](http://download.bio2rdf.org/release/2/release.html)
 * [Bio2RDF Release 3 Datasets](http://s4.semanticscience.org/bio2rdf/3/) - beta
 * [Tutorial material](https://github.com/bio2rdf/bio2rdf-scripts/wiki/Bio2RDF-Release-2-ICBO-Tutorials)
+* [yasgui - sparql query assistant](yasgui.laurensrietveld.nl)
 
 **[BridgeDb](http://bridgedb.org)** provides a framework for identifier mapping and annotation for genes, proteins, metabolites and drugs. The project includes default databases that cover dozens of species and over hundred major identifier and annotation datasources. BridgeDb is also hosted as a web service for REST queries.
  * contact: 
