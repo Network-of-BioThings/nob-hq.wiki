@@ -26,6 +26,11 @@
  * [Example annotated CRAFT article](http://compbio.ucdenver.edu/Craft/index.xhtml#/12925238)
  * contact: @University of Colorado: Mike Bada
 
+**[DGIdb](http://dgidb.genome.wustl.edu/)** is a drug-gene database integrating associations from several public and expert-curated data sources.  DGIdb can be queried through a [web interface] (http://dgidb.genome.wustl.edu/) and an API (http://dgidb.genome.wustl.edu/api).
+
+* contact: @The Genome Institute at Washington University
+  * Malachi Griffith, Obi Griffith
+
 **[DisGeNET](http://ibi.imim.es/web/DisGeNET/v01/)** is a gene-disease database integrating gene-disease associations from several public, expert, curated data sources and text mining derived associations.  DisGeNET can be queried through a [web interface] (http://ibi.imim.es/web/DisGeNET/v01/search), by a plugin created for [Cytoscape](http://ibi.imim.es/web/DisGeNET/v01/download), by a [faceted browser](http://rdf.imim.es/fct/) or a [SPARQL endpoint](http://rdf.imim.es/sparql/)
 * [Tutorial material](https://www.dropbox.com/s/p6fqtz10kav95bi/DisGeNET-Release2014-Presentation-NoB-Hackathon-Maastricht-26-27April.pdf)
 * contact: 
