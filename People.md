@@ -13,7 +13,7 @@
 
 
 ### Participants
-[Adrien Coulet](www.loria.fr/~coulet/), Assistant Professor @ University of Lorraine, France & Inria
+[Adrien Coulet](http://www.loria.fr/~coulet/), Assistant Professor @ University of Lorraine, France & Inria
 * expertise: ontology, linked data, semantic web, knowledge extraction
 
 [Anders Riutta](http://wikipathways.org/index.php/Development#Anders_Riutta), Software Engineer @ Gladstone Institutes
