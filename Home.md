@@ -5,11 +5,13 @@ The Network of BioThings Consortium aims to develop a comprehensive, up-to-date 
 * [Use Cases](https://github.com/Network-of-BioThings/nob-hq/wiki/NoB-Use-Cases)
 * [Tutorials](https://github.com/Network-of-BioThings/nob-hq/wiki/NoB-Hackathon-Tutorials)
 
-## Discussions
-[day1 summary](nobhackday1)
-
-[Variant Group] (https://github.com/Network-of-BioThings/nob-hq/wiki/Variants-Group) 
-
 ## Events
-* [The 1st NoB Hackathon](https://github.com/Network-of-BioThings/nob-hq/wiki/1st-Network-of-BioThings-Hackathon) - April 26-27, 2014 
+* [The 1st NoB Hackathon](https://github.com/Network-of-BioThings/nob-hq/wiki/1st-Network-of-BioThings-Hackathon) - April 26-27, 2014
+  * [day1 summary](nobhackday1)
+  * submitted projects
+    * [whypothesis](whypothesis)
+    * [biodiscoverer](biodiscoverer)
+    * [network of variant annotations](network-of-variant-annotations)
+    * [gettin'CRAFTy](gettingcrafty)
+    * [pubmed++](pubmed++)
 * Inaugural NoB Meeting @ BioCuration 2014
