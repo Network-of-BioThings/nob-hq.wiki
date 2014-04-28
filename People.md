@@ -59,7 +59,7 @@ Jack Park
 * expertise: RDF, SPARQL, BioPortal
 * projects: NCBO, BioPortal, 4store
 
-[Nikhil R Podduturi](http://cherrylab.stanford.edu/people/ENCODE-staff.html), Research Engineer @ Stanford
+[Nikhil R Podduturi], Research Engineer @ Stanford
 * expertise: ontologies, genomics, bioinformatics, GPGPU, Java, C/C++, CUDA, Python etc
 * projects: ENCODE, SGD
 
