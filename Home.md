@@ -13,5 +13,5 @@ The Network of BioThings Consortium aims to develop a comprehensive, up-to-date 
     * [biodiscoverer](biodiscoverer)
     * [network of variant annotations](network-of-variant-annotations)
     * [gettin'CRAFTy](gettingcrafty)
-    * [pubmed++](pubmed++)
+    * [pubmed++](https://github.com/Network-of-BioThings/pubmed_plus)
 * Inaugural NoB Meeting @ BioCuration 2014
