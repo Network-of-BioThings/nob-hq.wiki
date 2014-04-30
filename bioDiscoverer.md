@@ -8,7 +8,7 @@ Problem: Understand what resources are available, how to connect these resources
 
 Idea: Search across multiple databases to allow a user to compare information available (phenotype, disease, genes, pathways, drugs).
 
-Summary:
+Summary: During the Network of Biothings Hackathon 2014, the team successfully pulled data from all the listed resources and integrated the data from WikiPathways and Bio2RDF. The Monarch integration was almost complete, but the team ran into challenges with error handling for HTTP requests and with data reshaping to mesh with the rest of the data. Another day would have been required to fully complete the integration.
 
 Resources:
 * Monarch
