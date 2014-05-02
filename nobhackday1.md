@@ -8,4 +8,4 @@ each group should provide a summary of their progress.
 
 [GettinCRAFTy](GettinCRAFTy-day1-progress)
 
-[drug-disease reasoning] (drug-disease-reasoning)
+[whypothesis] (path-focused explanations for mined associations)
