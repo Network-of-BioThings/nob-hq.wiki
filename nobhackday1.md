@@ -8,4 +8,4 @@ each group should provide a summary of their progress.
 
 [GettinCRAFTy](GettinCRAFTy-day1-progress)
 
-[whypothesis] (path-focused explanations for mined associations)
+[Whypothesis](https://github.com/Network-of-BioThings/nob-hq/wiki/whypothesis)] (path-focused explanations for mined associations)
