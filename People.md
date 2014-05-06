@@ -87,4 +87,4 @@ Nikhil R Podduturi, Research Engineer @ Stanford
 [Pavel Novichkov] (https://www.researchgate.net/profile/Pavel_Novichkov), Research Scientist, Lawrence Berkeley National Laboratory
 * expertise (science): comparative genomics, transcriptional regulation 
 * expertise (programming): Java and Java-based technologies(JSP, Java servlets, GWT); relational, document-oriented and graph databases (MySQL, MSSQL, MongoDB, Neo4j) 
-* projects: [DOE Systems Biology Knowledgebase, KBase](http://kbase.us), [ENIGMA] (http://enigma.lbl.gov)
+* projects: [DOE Systems Biology Knowledgebase (KBase)](http://kbase.us), [ENIGMA] (http://enigma.lbl.gov)
