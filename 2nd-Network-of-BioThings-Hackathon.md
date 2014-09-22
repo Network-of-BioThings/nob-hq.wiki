@@ -26,7 +26,7 @@ Come join us for networking, designing, and coding culminating in prize-winning 
 ## North American Site
 **Location**: Location: TBA (but probably at UC San Diego campus)
 
-**Registration**: $40 per in-person participant; free for remote participants - register [here](URL for registration site here) - Max 60 participants - first come first served!
+**Registration**: $40 per in-person participant; free for remote participants - (registration not yet open) - Max 60 participants - first come first served!
 **Scholarships**:  Scholarships are available!  Please contact us - women are especially encouraged to attend.
 
 **Sponsors**
