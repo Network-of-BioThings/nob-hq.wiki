@@ -61,7 +61,8 @@ The ([#networkofbiothings](https://twitter.com/search?q=%23networkbiothings&f=re
 * Network data visualization
 * Crowdsourcing systems for annotation and information extraction
 * Representation and integration of the human variome
-Please visit and contribute to the ([specific list of project ideas](https://docs.google.com/document/d/1iWqF67Fppvk39CECwB2kb7Wrtljn6SnvpCHc7gf7FO4/edit).
+
+Please visit and contribute to the [specific list of project ideas](https://docs.google.com/document/d/1iWqF67Fppvk39CECwB2kb7Wrtljn6SnvpCHc7gf7FO4/edit).
 
 
 
