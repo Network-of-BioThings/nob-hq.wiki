@@ -1,10 +1,4 @@
-Network of BioThings Use cases to be filled in by participants!  Note that the projects that have a proposer labeled "**_in absentia_**" are free to be claimed by anyone at the hackathon!
-
-#EDITING moved to Google Drive!
-drive version of this is here: [NoB use cases](https://docs.google.com/document/d/1dZlgX7EpCoOB11wUEboGQQfMfdymZim_8-nnXieVOx8/edit#heading=h.1k8v4m364mjo)
-
-
-
+This is an archive of the NoB Use Cases submitted for the first hackathon (Stanford April, 2014).  Please see the new [Google doc for ideas proposed for the next hackathon](https://docs.google.com/document/d/1iWqF67Fppvk39CECwB2kb7Wrtljn6SnvpCHc7gf7FO4/edit#) (San Diego, November, 2014)
 
 # For the moment, do NOT edit below...
 
