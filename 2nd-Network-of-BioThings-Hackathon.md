@@ -5,11 +5,10 @@
 **Where**: This hackathon will be held at:
 * UC San Diego (we think)
 
-**Why**: Despite the massive amount of biomedical literature, only a small amount is available in a form that is readily computable. The National Center for Biomedical Ontology (NCBO) is hosting the first hackathon to develop a comprehensive Network of BioThings (proteins, genes, pathways, mutations, drugs, diseases) extracted from scientific research articles and integrated with public biomedical data (see blog post http://goo.gl/i91ngK). During this hackathon, we will (1) identify motivating use cases, (2) define a shared, sustainable, multi-component infrastructure to build the NoB, and (3) implement common data representations, ontology-based programmatic interfaces, and develop cool applications. We will do this in an open, scalable, responsive manner so that it becomes a major asset for hackers and biomedical researchers worldwide. 
+**Why**: Despite the massive amount of biomedical literature, only a small amount is available in a form that is readily computable. This hackathon will help develop a comprehensive Network of BioThings (proteins, genes, pathways, mutations, drugs, diseases) extracted from scientific research articles and integrated with public biomedical data (see blog post http://goo.gl/i91ngK). During this hackathon, we will (1) identify motivating use cases, (2) define a shared, sustainable, multi-component infrastructure to build the NoB, and (3) implement common data representations, ontology-based programmatic interfaces, and develop cool applications. We will do this in an open, scalable, responsive manner so that it becomes a major asset for hackers and biomedical researchers worldwide. 
 
 This Hackathon will feature
   * networking and mentoring with leading researchers and experts
-  * tutorials on text mining, terminology services, indexing and querying structured data.
   * prizes for most significant contributions 
 
 **Who**: We’re looking for:
@@ -55,4 +54,16 @@ Pitches and Demos
 
 11:45: 
 Prize announcements
+
+## Project ideas 
+The ([#networkofbiothings](https://twitter.com/search?q=%23networkbiothings&f=realtime)) is broad and wide-ranging set of ideas.  We welcome any project that a) is awesome and b) can be linked back to the core, high-level mission of generating new biological and medical knowledge.  To help spur ideation, a few broad areas of particular interest include:
+* Automated hypothesis generation/testing
+* Network data visualization
+* Crowdsourcing systems for annotation and information extraction
+* Representation and integration of the human variome
+Please visit and contribute to the ([specific list of project ideas](https://docs.google.com/document/d/1iWqF67Fppvk39CECwB2kb7Wrtljn6SnvpCHc7gf7FO4/edit).
+
+
+
+
 
