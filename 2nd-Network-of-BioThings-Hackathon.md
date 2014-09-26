@@ -24,7 +24,7 @@ This Hackathon will feature
 Come join us for networking, designing, and coding culminating in prize-winning pitches and demos!
 
 ## North American Site
-**Location**: Location: TBA (but probably at UC San Diego campus)
+**Location**: Location: 5th floor of the CALIT2 building, UCSD http://www.calit2.net/about/info/ucsd/
 
 **Registration**: $40 per in-person participant; free for remote participants - (registration not yet open) - Max 60 participants - first come first served!
 **Scholarships**:  Scholarships are available!  Please contact us - students, minorities and women are especially encouraged to apply.
@@ -63,7 +63,6 @@ The ([#networkofbiothings](https://twitter.com/search?q=%23networkbiothings&f=re
 * Representation and integration of the human variome
 
 Please visit and contribute to the [specific list of project ideas](https://docs.google.com/document/d/1iWqF67Fppvk39CECwB2kb7Wrtljn6SnvpCHc7gf7FO4/edit).
-
 
 
 
