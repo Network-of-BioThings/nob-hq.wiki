@@ -3,7 +3,7 @@
 **When**: November 7-9, 2014
 
 **Where**: This hackathon will be held at:
-* UC San Diego (we think)
+* UC San Diego on the 5th floor of the CALIT2 building.  http://www.calit2.net/about/info/ucsd/
 
 **Why**: Despite the massive amount of biomedical literature, only a small amount is available in a form that is readily computable. This hackathon will help develop a comprehensive Network of BioThings (proteins, genes, pathways, mutations, drugs, diseases) extracted from scientific research articles and integrated with public biomedical data (see blog post http://goo.gl/i91ngK). During this hackathon, we will (1) identify motivating use cases, (2) define a shared, sustainable, multi-component infrastructure to build the NoB, and (3) implement common data representations, ontology-based programmatic interfaces, and develop cool applications. We will do this in an open, scalable, responsive manner so that it becomes a major asset for hackers and biomedical researchers worldwide. 
 
@@ -27,7 +27,7 @@ Come join us for networking, designing, and coding culminating in prize-winning 
 **Location**: Location: TBA (but probably at UC San Diego campus)
 
 **Registration**: $40 per in-person participant; free for remote participants - (registration not yet open) - Max 60 participants - first come first served!
-**Scholarships**:  Scholarships are available!  Please contact us - women are especially encouraged to attend.
+**Scholarships**:  Scholarships are available!  Please contact us - students, minorities and women are especially encouraged to apply.
 
 **Sponsors**
 Add you name here...
