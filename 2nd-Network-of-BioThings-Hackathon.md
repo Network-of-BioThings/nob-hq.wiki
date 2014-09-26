@@ -30,7 +30,8 @@ Come join us for networking, designing, and coding culminating in prize-winning 
 **Scholarships**:  Scholarships are available!  Please contact us - students, minorities and women are especially encouraged to apply.
 
 **Sponsors**
-Add you name here...
+The Neuroscience Information Framework (NIF) http://www.neuinfo.org/ is hosting the event.
+Add you name here if you want to supply some funding and get some advertising and good will!...
 
 ## European Site
 Are we doing this again?
