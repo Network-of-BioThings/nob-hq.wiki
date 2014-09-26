@@ -1,5 +1,9 @@
 **What**: 2nd Network of BioThings Hackathon ([#networkofbiothings](https://twitter.com/search?q=%23networkbiothings&f=realtime))
 
+**Sponsors**
+The Neuroscience Information Framework (NIF) http://www.neuinfo.org/ is hosting the event.
+Add your name here if you want to supply some funding (food, drinks, prizes) and get some advertising and good will!...
+
 **When**: November 7-9, 2014
 
 **Where**: This hackathon will be held at:
@@ -28,10 +32,6 @@ Come join us for networking, designing, and coding culminating in prize-winning 
 
 **Registration**: $40 per in-person participant; free for remote participants - (registration not yet open) - Max 60 participants - first come first served!
 **Scholarships**:  Scholarships are available!  Please contact us - students, minorities and women are especially encouraged to apply.
-
-**Sponsors**
-The Neuroscience Information Framework (NIF) http://www.neuinfo.org/ is hosting the event.
-Add you name here if you want to supply some funding and get some advertising and good will!...
 
 ## European Site
 Are we doing this again?
@@ -64,7 +64,6 @@ The ([#networkofbiothings](https://twitter.com/search?q=%23networkbiothings&f=re
 * Representation and integration of the human variome
 
 Please visit and contribute to the [specific list of project ideas](https://docs.google.com/document/d/1iWqF67Fppvk39CECwB2kb7Wrtljn6SnvpCHc7gf7FO4/edit).
-
 
 
 
