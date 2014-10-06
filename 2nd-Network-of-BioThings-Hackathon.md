@@ -66,5 +66,7 @@ The ([#networkofbiothings](https://twitter.com/search?q=%23networkbiothings&f=re
 * Crowdsourcing systems for annotation and information extraction
 * Representation and integration of the human variome
 
+Please feel free to either come up with something completely new or take an existing open source project and expand its functionality.
+
 Please visit and contribute to the [specific list of project ideas](https://docs.google.com/document/d/1iWqF67Fppvk39CECwB2kb7Wrtljn6SnvpCHc7gf7FO4/edit).
 
