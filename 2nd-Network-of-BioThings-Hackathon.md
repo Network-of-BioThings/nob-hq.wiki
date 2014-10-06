@@ -1,6 +1,6 @@
 **What**: 2nd Network of BioThings Hackathon ([#networkofbiothings](https://twitter.com/search?q=%23networkbiothings&f=realtime))
 
-**Apply!** [Please let us know you want to come!!! (click to sign up form)](http://goo.gl/forms/ytSSafZvfN)  
+**Sign up!** [Please let us know you want to come!!! (click to sign up form)](http://goo.gl/forms/ytSSafZvfN)  
 
 **Sponsors**
 * The Neuroscience Information Framework (NIF) http://www.neuinfo.org/ is hosting the event.
@@ -31,14 +31,11 @@ This Hackathon will feature
   * Skills in Large Text/Data Indexing, Facet Search and Browse, and REST APIs
   * Domain experts to advise on motivating use cases
 
-**Apply!** [Please let us know you want to come!!! (click to sign up form)](http://goo.gl/forms/ytSSafZvfN)  
-
 Come join us for networking, designing, and coding culminating in prize-winning pitches and demos!
 
-**Registration**: $40 per in-person participant; free for remote participants - (registration not yet open) - Max 60 participants - first come first served!
-**Scholarships**:  **Multiple scholarships are available!**  Please contact us - students, minorities and women are especially encouraged to apply.
+**Registration**: Fees to be determined ($40.00 or less) Max 60 participants - first come first served!  To reserve your spot, [Please let us know you want to come!!! (click to sign up form)](http://goo.gl/forms/ytSSafZvfN)
 
-**Apply!** [Please let us know you want to come!!! (click to sign up form)](http://goo.gl/forms/ytSSafZvfN)  
+**Scholarships**:  **Multiple scholarships are available!**  Please check the box on the application form to let us know you are interested - students, minorities and women are especially encouraged to apply.
 
 ###Schedule
 
@@ -60,7 +57,7 @@ Pitches and Demos
 11:45: 
 Prize announcements
 
-**Apply!** [Please let us know you want to come!!! (click to sign up form)](http://goo.gl/forms/ytSSafZvfN)  
+**Sign up!** [Please let us know you want to come!!! (click to sign up form)](http://goo.gl/forms/ytSSafZvfN)  
 
 ## Project ideas 
 The ([#networkofbiothings](https://twitter.com/search?q=%23networkbiothings&f=realtime)) is broad and wide-ranging set of ideas.  We welcome any project that a) is awesome and b) can be linked back to the core, high-level mission of generating new biological and medical knowledge.  To help spur ideation, a few broad areas of particular interest include:
@@ -70,5 +67,4 @@ The ([#networkofbiothings](https://twitter.com/search?q=%23networkbiothings&f=re
 * Representation and integration of the human variome
 
 Please visit and contribute to the [specific list of project ideas](https://docs.google.com/document/d/1iWqF67Fppvk39CECwB2kb7Wrtljn6SnvpCHc7gf7FO4/edit).
-
 
