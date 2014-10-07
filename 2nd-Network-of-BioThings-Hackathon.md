@@ -40,7 +40,7 @@ Come join us for networking, designing, and coding culminating in prize-winning 
 ###Schedule
 
 ***Friday, November 7***
-6-10pm : 
+6pm-10pm : 
 Welcome social / project team formation
 
 ***Saturday, November 8***
@@ -48,13 +48,13 @@ Welcome social / project team formation
 Hacking !
 
 ***Sunday, November, 9***
-9am-10:30: 
+9am-10:30am: 
 Final hacking / presentation preparation
 
-10:30:11:30 
+10:30am:11:30am 
 Pitches and Demos
 
-11:45: 
+11:45am 
 Prize announcements
 
 **Sign up!** [Please let us know you want to come!!! (click to sign up form)](http://goo.gl/forms/ytSSafZvfN)  
