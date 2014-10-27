@@ -6,6 +6,7 @@
 * The Neuroscience Information Framework (NIF) http://www.neuinfo.org/ is hosting the event.
 * San Diego Center for Systems Biology http://sdcsb.ucsd.edu/ $
 * NDex http://www.ndexbio.org/ $
+* The International Society for Biocuration http://www.biocurator.org/ $
 * Add your name here if you want to supply some funding (for food, drinks, prizes, scholarships) and get some advertising and good will!...
 
 **Contact**: Please send questions or comments to the Network of Biothings mailing list.  https://groups.google.com/forum/#!forum/network-of-biothings
@@ -69,4 +70,3 @@ The ([#networkofbiothings](https://twitter.com/search?q=%23networkbiothings&f=re
 Please feel free to either come up with something completely new or take an existing open source project and expand its functionality.
 
 Please visit and contribute to the [specific list of project ideas](https://docs.google.com/document/d/1iWqF67Fppvk39CECwB2kb7Wrtljn6SnvpCHc7gf7FO4/edit).
-
