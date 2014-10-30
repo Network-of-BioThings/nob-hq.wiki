@@ -11,6 +11,8 @@
 
 **Contact**: Please send questions or comments to the Network of Biothings mailing list.  https://groups.google.com/forum/#!forum/network-of-biothings
 
+**Chat**:  We have set up a room in Hall for live conversations for both local and remote participants.  Here is the link to join up: https://hall.com/i/UqtUwjby_l4Pe0GbDZ58Sg
+
 **When**: November 7-9, 2014
 
 **Where**: This hackathon will be held at:
@@ -69,4 +71,4 @@ The ([#networkofbiothings](https://twitter.com/search?q=%23networkbiothings&f=re
 
 Please feel free to either come up with something completely new or take an existing open source project and expand its functionality.
 
-Please visit and contribute to the [specific list of project ideas](https://docs.google.com/document/d/1iWqF67Fppvk39CECwB2kb7Wrtljn6SnvpCHc7gf7FO4/edit).
+Please visit **and contribute your own ideas to** the [specific list of project ideas](https://docs.google.com/document/d/1iWqF67Fppvk39CECwB2kb7Wrtljn6SnvpCHc7gf7FO4/edit).
