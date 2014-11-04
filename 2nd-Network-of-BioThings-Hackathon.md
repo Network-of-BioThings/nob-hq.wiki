@@ -1,6 +1,6 @@
 **What**: 2nd Network of BioThings Hackathon ([#networkofbiothings](https://twitter.com/search?q=%23networkbiothings&f=realtime))
 
-**Sign up!** [Please let us know you want to come!!! (click to sign up form)](http://goo.gl/forms/ytSSafZvfN)  
+**[Click here to register!](https://www.eventbrite.com/e/network-of-biothings-hackathon-tickets-14117741545)**
 
 **Sponsors**
 * The Neuroscience Information Framework (NIF) http://www.neuinfo.org/ is hosting the event.
@@ -36,9 +36,9 @@ This Hackathon will feature
 
 Come join us for networking, designing, and coding culminating in prize-winning pitches and demos!
 
-**Registration**: Fees to be determined ($40.00 or less) Max 60 participants - first come first served!  To reserve your spot, [Please let us know you want to come!!! (click to sign up form)](http://goo.gl/forms/ytSSafZvfN)
+**Registration**: Fees to be determined ($40.00 or less) Max 60 participants - first come first served!  **[Click here to register!](https://www.eventbrite.com/e/network-of-biothings-hackathon-tickets-14117741545)**
 
-**Scholarships**:  **Multiple scholarships are available!**  Please check the box on the application form to let us know you are interested - students, minorities and women are especially encouraged to apply.
+**Scholarships**:  **Multiple financial need-based scholarships are available!**  Please contact ben.mcgee.good at gmail to request one.  !
 
 ###Schedule
 
@@ -60,7 +60,7 @@ Pitches and Demos
 11:45am 
 Prize announcements
 
-**Sign up!** [Please let us know you want to come!!! (click to sign up form)](http://goo.gl/forms/ytSSafZvfN)  
+**[Click here to register!](https://www.eventbrite.com/e/network-of-biothings-hackathon-tickets-14117741545)**  
 
 ## Project ideas 
 The ([#networkofbiothings](https://twitter.com/search?q=%23networkbiothings&f=realtime)) is broad and wide-ranging set of ideas.  We welcome any project that a) is awesome and b) can be linked back to the core, high-level mission of generating new biological and medical knowledge.  To help spur ideation, a few broad areas of particular interest include:
