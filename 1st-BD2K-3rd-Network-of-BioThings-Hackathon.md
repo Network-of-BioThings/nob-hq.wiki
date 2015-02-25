@@ -48,14 +48,17 @@ Come join us for networking, designing, and coding culminating in prize-winning 
 ###Schedule
 
 ***Thursday, May 7***
+
 6pm-10pm : 
 Welcome social / project team formation
 
 ***Friday, May 8***
+
 9am-? : 
 Hacking !
 
 ***Saturday, May, 9***
+
 9am-2pm : 
 Hacking / presentation preparation
 
