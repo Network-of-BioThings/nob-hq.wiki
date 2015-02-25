@@ -8,7 +8,9 @@ This Hackathon will feature
 
 **Sponsors**
 * [National Institutes of Health (NIH) Big Data to Knowledge (BD2K) Initiative](http://bd2k.nih.gov/)
-* UCSD Division of Biomedical Informatics
+  * Heart of Data Science BD2K Center of Excellence (http://www.heartbd2k.org/)
+  * CEDAR BD2K Center of Excellence (http://med.stanford.edu/cedar.html)
+  * BioCaddie BD2K Data Discovery Index (https://biocaddie.org/)
 * Add your name here if you want to supply some funding (for food, drinks, prizes, scholarships) and get some advertising and good will!...
 
 **Contact**: Please send questions or comments to the Network of Biothings mailing list.  https://groups.google.com/forum/#!forum/network-of-biothings
