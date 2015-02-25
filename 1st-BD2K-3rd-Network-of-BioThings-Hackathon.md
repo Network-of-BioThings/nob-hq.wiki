@@ -80,4 +80,4 @@ We welcome any project that a) is awesome and b) can be linked back to the core,
 
 Please feel free to either come up with something completely new or take an existing open source project and expand its functionality.
 
-Please visit **and contribute your own ideas to** the [specific list of project ideas](https://docs.google.com/document/d/1AEzaMaH1NPBIS9Jg7xVPXbnAs4jlCXbmUk-eUAYkb4k/edit).
+Please visit **and contribute your own ideas to** the [specific list of project ideas](https://docs.google.com/document/d/1AEzaMaH1NPBIS9Jg7xVPXbnAs4jlCXbmUk-eUAYkb4k/edit?usp=sharing).
