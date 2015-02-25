@@ -1,14 +1,15 @@
 **What**: 1st BD2K / 3rd Network of BioThings Hackathon ([#BD2K](https://twitter.com/hashtag/BD2K?f=realtime) [#networkofbiothings](https://twitter.com/search?q=%23networkbiothings&f=realtime))
 
+This Hackathon will feature
+  * networking and mentoring with leading researchers and experts
+  * prizes for the best contributions!
+
 **Registration link coming soon!**
 
 **Sponsors**
 * [National Institutes of Health (NIH) Big Data to Knowledge (BD2K) Initiative](http://bd2k.nih.gov/)
 * UCSD Division of Biomedical Informatics
 * Add your name here if you want to supply some funding (for food, drinks, prizes, scholarships) and get some advertising and good will!...
-This Hackathon will feature
-  * networking and mentoring with leading researchers and experts
-  * prizes for the best contributions!
 
 **Contact**: Please send questions or comments to the Network of Biothings mailing list.  https://groups.google.com/forum/#!forum/network-of-biothings
 
