@@ -55,14 +55,14 @@ Welcome social / project team formation
 9am-? : 
 Hacking !
 
-***Sunday, November, 9***
-9am-2pm: 
-Final hacking / presentation preparation
+***Saturday, May, 9***
+9am-2pm : 
+Hacking / presentation preparation
 
-2pm:3pm 
+2pm-3pm :
 Pitches and Demos
 
-3:30pm 
+3:30pm :
 Prize announcements
 
 ## Project ideas 
