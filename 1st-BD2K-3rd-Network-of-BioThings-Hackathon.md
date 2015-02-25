@@ -17,8 +17,8 @@ This Hackathon will feature
 
 **When**: May 7-9, 2015
 
-**Where**: This hackathon will be held at:
-* The Scripps Research Institute (TSRI) [Hazen Campus](https://goo.gl/maps/Rt6x7)
+**Where**: This hackathon will be held at [The Scripps Research Institute (TSRI) Hazen Campus](https://goo.gl/maps/Rt6x7)
+
 See map for details: https://www.scripps.edu/california/about/scripps-conf-rms.pdf
 
 **Why**: 
@@ -29,8 +29,6 @@ During this hackathon we will work on projects relating to any of the major chal
 * Developing effective, robust, reproducible and interoperable means of sharing data and software tools
 * Developing new methods for analyzing biomedical big data
 * Training researchers for analyzing biomedical big data
-
-Despite the massive amount of biomedical literature, only a small amount is available in a form that is readily computable. A goal of this hackathon will be to help develop a comprehensive Network of BioThings (proteins, genes, pathways, mutations, drugs, diseases) extracted from scientific research articles and integrated with public biomedical data (see blog post http://goo.gl/i91ngK). During this hackathon, we will (1) identify motivating use cases, (2) define a shared, sustainable, multi-component infrastructure to build the NoB, and (3) implement common data representations, ontology-based programmatic interfaces, and develop cool applications. We will do this in an open, scalable, responsive manner so that it becomes a major asset for hackers and biomedical researchers worldwide. Participants are welcome to work on any projects within the scope of biomedical Big Data and may come up with something brand new or work on existing open source projects.
 
 **Who**: We’re looking for:
   * Hackers and Mentors
@@ -72,11 +70,12 @@ Pitches and Demos
 Prize announcements
 
 ## Project ideas 
-We welcome any project that a) is awesome and b) can be linked back to the core, high-level mission of generating new biological and medical knowledge.  To help spur ideation, a few broad areas of particular interest include:
+We welcome any project that a) is awesome and b) can be linked back to the mission of generating or facilitating the generation of new biological and medical knowledge.  To help spur ideation, a few broad areas of particular interest include:
 * Automated hypothesis generation/testing
 * Network data visualization
 * Crowdsourcing systems for annotation and information extraction
 * Representation and integration of the human variome
+* Development of a comprehensive Network of BioThings (proteins, genes, pathways, mutations, drugs, diseases) extracted from scientific research articles and integrated with public biomedical data (see blog post http://goo.gl/i91ngK)
 
 Please feel free to either come up with something completely new or take an existing open source project and expand its functionality.
 
