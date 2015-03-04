@@ -2,7 +2,9 @@
 
 This Hackathon will feature
   * networking and mentoring with leading researchers and experts
-  * prizes for the best contributions!
+  * hacking on exciting projects
+  * prizes for the best contributions!  ($500 1st place, 2nd.. TBA)
+  * delicious food during the hackathon (Thursday: Dinner; Friday: Breakfast, Lunch, Dinner; Saturday: Breakfast & Lunch). Food will be provided by Phil's BBQ, Bombay Coast, Regent's Pizza ...
 
 **[Register Here](https://www.eventbrite.com/e/bd2k-hackathon-tsri-tickets-16010420599)**
 
@@ -40,11 +42,10 @@ During this hackathon we will work on projects relating to any of the major chal
   * Skills in Large Text/Data Indexing, Facet Search and Browse, and REST APIs
   * Domain experts to advise on motivating use cases
 
-Come join us for networking, designing, and coding culminating in prize-winning pitches and demos!
+**Registration**: Fees: $30.00. Max 50 participants - first come first served! 
 
-**Registration**: Fees to be determined ($40.00 or less) Max 60 participants - first come first served!  
-
-**Scholarships**:  **Please contact gstupp at scripps to sponsor a scholarship!
+**Scholarships**:  Several scholarships will be available. Look for future announcements. 
+**Please contact gstupp at scripps to sponsor a scholarship!
 
 ###Schedule
 
