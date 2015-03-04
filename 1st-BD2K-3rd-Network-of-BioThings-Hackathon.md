@@ -4,7 +4,7 @@ This Hackathon will feature
   * networking and mentoring with leading researchers and experts
   * prizes for the best contributions!
 
-**Registration link coming soon!**
+**[Register Here](https://www.eventbrite.com/e/bd2k-hackathon-tsri-tickets-16010420599)**
 
 **Sponsors**
 * [National Institutes of Health (NIH) Big Data to Knowledge (BD2K) Initiative](http://bd2k.nih.gov/)
