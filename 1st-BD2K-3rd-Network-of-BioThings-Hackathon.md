@@ -9,11 +9,16 @@ This Hackathon will feature
 **[Register Here](https://www.eventbrite.com/e/bd2k-hackathon-tsri-tickets-16010420599)**
 
 **Sponsors**
-* [National Institutes of Health (NIH) Big Data to Knowledge (BD2K) Initiative](http://bd2k.nih.gov/)
-  * Heart of Data Science BD2K Center of Excellence (http://www.heartbd2k.org/)
-  * CEDAR BD2K Center of Excellence (http://med.stanford.edu/cedar.html)
-  * BioCaddie BD2K Data Discovery Index (https://biocaddie.org/)
-* Add your name here if you want to supply some funding (for food, drinks, prizes, scholarships) and get some advertising and good will!...
+* Heart of Data Science BD2K Center of Excellence (http://www.heartbd2k.org/)
+* CEDAR BD2K Center of Excellence (http://med.stanford.edu/cedar.html)
+* NHLBI Proteomics Center / COPaKB (http://www.heartproteome.org)
+
+Add your name here if you want to supply some funding (for food, drinks, prizes, scholarships) and get some advertising and good will!...
+
+**Supporters**
+* Sage Bionetworks (http://sagebase.org)
+* European Bioinformatics Institute (http://www.ebi.ac.uk)
+* BioCaddie BD2K Data Discovery Index (https://biocaddie.org/)
 
 **Contact**: Please send questions or comments to the Network of Biothings mailing list.  https://groups.google.com/forum/#!forum/network-of-biothings
 
