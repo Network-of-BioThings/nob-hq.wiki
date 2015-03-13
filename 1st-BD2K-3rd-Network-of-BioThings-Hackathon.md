@@ -16,9 +16,11 @@ This Hackathon will feature
 Add your name here if you want to supply some funding (for food, drinks, prizes, scholarships) and get some advertising and good will!...
 
 **Supporters**
+* International Society for Biocuration (http://www.biocurator.org/) 
 * Sage Bionetworks (http://sagebase.org)
 * European Bioinformatics Institute (http://www.ebi.ac.uk)
 * BioCaddie BD2K Data Discovery Index (https://biocaddie.org/)
+
 
 **Contact**: Please send questions or comments to the Network of Biothings mailing list.  https://groups.google.com/forum/#!forum/network-of-biothings
 
