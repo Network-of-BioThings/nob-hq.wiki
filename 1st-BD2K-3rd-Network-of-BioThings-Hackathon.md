@@ -13,6 +13,10 @@ This Hackathon will feature
 * CEDAR BD2K Center of Excellence (http://med.stanford.edu/cedar.html)
 * NHLBI Proteomics Center / COPaKB (http://www.heartproteome.org)
 
+<img src="http://www.heartbd2k.org/sites/549320f52fc5cc862b000002/theme/images/logo.png" width="300"/> 
+<img src="http://med.stanford.edu/cedar/_jcr_content/main/panel_builder/panel_1/image.img.320.high.jpg" width="200"/>
+<img src="http://www.heartproteome.org/copa/assets/img/copakb.png" height="75"/>
+
 Add your name here if you want to supply some funding (for food, drinks, prizes, scholarships) and get some advertising and good will!...
 
 **Supporters**
@@ -20,6 +24,11 @@ Add your name here if you want to supply some funding (for food, drinks, prizes,
 * Sage Bionetworks (http://sagebase.org)
 * European Bioinformatics Institute (http://www.ebi.ac.uk)
 * BioCaddie BD2K Data Discovery Index (https://biocaddie.org/)
+
+<img src="http://www.biocurator.org/images/logo.gif" height="70"/>
+<img src="http://sagebase.org/wordpress/wp-content/uploads/2014/12/sage_logo.jpg" width="150"/>
+<img src="http://www.ebi.ac.uk/web_guidelines/images/logos/EMBL-EBI/EMBL_EBI_Logo_black.png" width="150"/>
+<img src="https://biocaddie.org/sites/default/files/biocaddie-logo.png" width="150"/>
 
 
 **Contact**: Please send questions or comments to the Network of Biothings mailing list.  https://groups.google.com/forum/#!forum/network-of-biothings
