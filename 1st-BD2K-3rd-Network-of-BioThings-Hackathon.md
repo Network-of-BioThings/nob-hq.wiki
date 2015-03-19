@@ -27,6 +27,7 @@ This Hackathon will feature
 <img src="http://i.imgur.com/899o0Qi.png" height="70"/>
 <img src="http://sagebase.org/wordpress/wp-content/uploads/2014/12/sage_logo.jpg" width="150"/>
 <img src="http://www.ebi.ac.uk/web_guidelines/images/logos/EMBL-EBI/EMBL_EBI_Logo_black.png" width="150"/>
+
 <img src="https://biocaddie.org/sites/default/files/biocaddie-logo.png" width="150"/>
 <img src="http://i.imgur.com/oIpvLcI.png?1" height="100">
 
