@@ -42,7 +42,7 @@ See map for details: https://www.scripps.edu/california/about/scripps-conf-rms.p
 Fees: $30.00. Max 50 participants - first come first served!
 Includes food & drinks, eligibility for prizes, and a fancy t-shirt.
 
-**Scholarships**:  Several scholarships will be available. Please fill out [this form](https://docs.google.com/forms/d/13GqTQ4u43MZSnkaFyXhpg7wO12d-LqH5WgHFxq-1p-o/viewform) to be considered for a travel award or scholarship.
+**Scholarships**:  Several scholarships will be available to promote education and diversity. Please fill out [this form](https://docs.google.com/forms/d/13GqTQ4u43MZSnkaFyXhpg7wO12d-LqH5WgHFxq-1p-o/viewform) to be considered for a travel award or scholarship.
 
 **Please contact gstupp at scripps to sponsor a scholarship!
 
