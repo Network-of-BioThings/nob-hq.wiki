@@ -56,13 +56,14 @@ During this hackathon we will work on projects relating to any of the major chal
 * Training researchers for analyzing biomedical big data
 
 **Who**: We’re looking for:
+  ** We welcome participants regardless of programming ability or biological knowledge!! **
   * Hackers and Mentors
   * Biologists, Text Miners and Data Wranglers
+  * Developers of visualizations for presenting and understanding large data sets
   * Ontologists, Terminologists, and Data Linkers
   * Semantic Web novices and experts
   * Systems and Network Biologists
   * Crowdsourcing experts and functional game designers
-  * Skills in Large Text/Data Indexing, Facet Search and Browse, and REST APIs
   * Domain experts to advise on motivating use cases
 
 **Contact**: Please send questions or comments to the Network of Biothings mailing list.  https://groups.google.com/forum/#!forum/network-of-biothings or gstupp at scripps
