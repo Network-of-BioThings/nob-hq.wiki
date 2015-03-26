@@ -56,6 +56,7 @@ During this hackathon we will work on projects relating to any of the major chal
 * Training researchers for analyzing biomedical big data
 
 **Who**: We’re looking for:
+
   ** We welcome participants regardless of programming ability or biological knowledge!! **
   * Hackers and Mentors
   * Biologists, Text Miners and Data Wranglers
