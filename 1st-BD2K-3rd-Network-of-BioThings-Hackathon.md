@@ -22,7 +22,7 @@ This Hackathon will feature
 * European Bioinformatics Institute (http://www.ebi.ac.uk)
 * BioCaddie BD2K Data Discovery Index (https://biocaddie.org/)
 * San Diego Center for Systems Biology (http://sdcsb.ucsd.edu/)
-* Add your name here if you want to supply some funding and get some advertising and good will!
+* Geek Girls (http://geekgirlcamp.com/)
 
 <img src="http://i.imgur.com/899o0Qi.png" height="70"/>
 <img src="http://sagebase.org/wordpress/wp-content/uploads/2014/12/sage_logo.jpg" width="150"/>
@@ -30,6 +30,7 @@ This Hackathon will feature
 
 <img src="https://biocaddie.org/sites/default/files/biocaddie-logo.png" width="150"/>
 <img src="http://i.imgur.com/oIpvLcI.png?1" height="100">
+<img src="http://i.imgur.com/HSWqGj8.jpg" height="100">
 
 **When**: May 7-9, 2015
 
