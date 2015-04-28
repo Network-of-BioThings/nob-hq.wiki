@@ -5,7 +5,7 @@
 This Hackathon will feature
   * networking and mentoring with leading researchers and experts
   * hacking on exciting projects
-  * prizes for the best contributions!  ($500 1st place, 2nd.. TBA)
+  * prizes for the best contributions!  ($500 1st place, $300 2nd place)
   * delicious food during the hackathon (Thursday: Dinner; Friday: Breakfast, Lunch, Dinner; Saturday: Breakfast & Lunch). Food will be provided by Phil's BBQ, Bombay Coast, Regent's Pizza ...
 
 **Sponsors**
