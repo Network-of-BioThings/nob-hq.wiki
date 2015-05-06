@@ -23,6 +23,7 @@ This Hackathon will feature
 * BioCaddie BD2K Data Discovery Index (https://biocaddie.org/)
 * San Diego Center for Systems Biology (http://sdcsb.ucsd.edu/)
 * Geek Girls (http://geekgirlcamp.com/)
+* Illumina (http://www.illumina.com/)
 
 <img src="http://i.imgur.com/899o0Qi.png" height="70"/>
 <img src="http://sagebase.org/wordpress/wp-content/uploads/2014/12/sage_logo.jpg" width="150"/>
@@ -31,6 +32,8 @@ This Hackathon will feature
 <img src="https://biocaddie.org/sites/default/files/biocaddie-logo.png" width="150"/>
 <img src="http://i.imgur.com/oIpvLcI.png?1" height="100">
 <img src="http://i.imgur.com/HSWqGj8.jpg" height="100">
+
+<img src="http://i.imgur.com/NIlJg7q.jpg" width="350">
 
 **When**: May 7-9, 2015
 
