@@ -1,6 +1,6 @@
 <img src="http://i.imgur.com/OcLk05k.jpg?1" width="650">
 
-**What**: 1st BD2K / 3rd Network of BioThings Hackathon ([#BD2K](https://twitter.com/hashtag/BD2K?f=realtime) [#networkofbiothings](https://twitter.com/search?q=%23networkbiothings&f=realtime))
+**What**: 1st BD2K / 3rd Network of BioThings Hackathon ([#hackBD2K](https://twitter.com/hashtag/hackBD2K?f=realtime))
 
 This Hackathon will feature
   * networking and mentoring with leading researchers and experts
