@@ -107,3 +107,6 @@ We welcome any project that a) is awesome and b) can be linked back to the missi
 Please feel free to either come up with something completely new or take an existing open source project and expand its functionality.
 
 Please visit **and contribute your own ideas to** the [specific list of project ideas](https://docs.google.com/document/d/1AEzaMaH1NPBIS9Jg7xVPXbnAs4jlCXbmUk-eUAYkb4k/edit?usp=sharing).
+
+## Participant feedback
+We are making this a semi-annual event, so every suggestion you give us this time will improve the experience next time.  Please log your feedback here: https://docs.google.com/document/d/1wDSsi9fsRVmYPqTFUfFys_ZKhrW16-SeK8zxUJwDah8/edit?usp=sharing
