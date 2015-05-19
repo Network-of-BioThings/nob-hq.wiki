@@ -11,6 +11,7 @@ This Hackathon will feature
 **Sponsors**
 * Heart of Data Science BD2K Center of Excellence (http://www.heartbd2k.org/)
 * CEDAR BD2K Center of Excellence (http://med.stanford.edu/cedar.html)
+* BioCaddie BD2K Data Discovery Index (https://biocaddie.org/)
 * NHLBI Proteomics Center / COPaKB (http://www.heartproteome.org)
 
 <img src="http://www.heartbd2k.org/sites/549320f52fc5cc862b000002/theme/images/logo.png" width="200"/> <img src="http://med.stanford.edu/cedar/_jcr_content/main/panel_builder/panel_1/image.img.320.high.jpg" width="150"/>
@@ -20,7 +21,6 @@ This Hackathon will feature
 * International Society for Biocuration (http://www.biocurator.org/) 
 * Sage Bionetworks (http://sagebase.org)
 * European Bioinformatics Institute (http://www.ebi.ac.uk)
-* BioCaddie BD2K Data Discovery Index (https://biocaddie.org/)
 * San Diego Center for Systems Biology (http://sdcsb.ucsd.edu/)
 * Geek Girls (http://geekgirlcamp.com/)
 * Illumina (http://www.illumina.com/)
