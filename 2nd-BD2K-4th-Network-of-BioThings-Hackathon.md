@@ -1,4 +1,3 @@
-<img src="http://i.imgur.com/OcLk05k.jpg?1" width="650">
 
 **What**: 2nd BD2K / 4th Network of BioThings Hackathon ([#hackBD2K](https://twitter.com/hashtag/hackBD2K?f=realtime))
 
