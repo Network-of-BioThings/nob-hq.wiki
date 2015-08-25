@@ -20,8 +20,6 @@ During this hackathon we will work on projects relating to any of the major chal
 * Training researchers for analyzing biomedical big data
 
 **Who**: We’re looking for:
-
-  ** We welcome participants regardless of programming ability or biological knowledge!! **
   * Hackers and Mentors
   * Biologists, Text Miners and Data Wranglers
   * Developers of visualizations for presenting and understanding large data sets
@@ -30,8 +28,8 @@ During this hackathon we will work on projects relating to any of the major chal
   * Systems and Network Biologists
   * Crowdsourcing experts and functional game designers
   * Domain experts to advise on motivating use cases
+  ** We welcome participants regardless of programming ability or biological knowledge!! **
 
-**Contact**: Please send questions or comments to the Network of Biothings mailing list.  https://groups.google.com/forum/#!forum/network-of-biothings or micheldumontier at stanford.edu
 
 ###Schedule
 
@@ -56,14 +54,16 @@ Pitches and Demos
 3:30pm :
 Prize announcements
 
-**Registration**: **[Register Here]()**
+**Registration**: **Coming Soon*
 
 Fees: $30.00. Max 50 participants - first come first served!
 Includes food & drinks, eligibility for prizes, and a fancy t-shirt.
 
-**Scholarships**:  Several scholarships will be available to promote education and diversity. Please fill out [this form]() to be considered for a travel award or scholarship.
+**Scholarships**:  Several scholarships will be available to promote education and diversity. Please contact micheldumontier at stanford.edu to request or sponsor a scholarship!
 
-**Please contact micheldumontier at stanford.edu to sponsor a scholarship!
+**Contact**: Please send questions or comments to the Network of Biothings mailing list.  https://groups.google.com/forum/#!forum/network-of-biothings or micheldumontier at stanford.edu
+
+
 
 ## Project ideas 
 We welcome any project that a) is awesome and b) can be linked back to the mission of generating or facilitating the generation of new biological and medical knowledge.  To help spur ideation, a few broad areas of particular interest include:
