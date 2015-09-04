@@ -33,12 +33,12 @@ During this hackathon we will work on projects relating to any of the major chal
 
 ###Schedule
 
-***Wednesday, Nov 11***
+***Wednesday, Nov 18***
 
 6pm-10pm : 
 Welcome social / project team formation
 
-***Thursday, Nov 12***
+***Thursday, Nov 19***
 
 9am-? : 
 Hacking !
