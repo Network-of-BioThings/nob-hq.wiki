@@ -1,4 +1,5 @@
 **What**: 2nd BD2K / 4th Network of BioThings Hackathon ([#hackBD2K](https://twitter.com/hashtag/hackBD2K?f=realtime))
+ https://goo.gl/9FrjQl
 
 This Hackathon will feature
   * networking and mentoring with leading researchers and experts
