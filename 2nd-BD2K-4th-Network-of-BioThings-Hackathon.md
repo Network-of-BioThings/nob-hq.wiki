@@ -57,7 +57,7 @@ Prize announcements
 
 **Registration**: [Registration Open](https://app.certain.com/profile/web/index.cfm?PKwebID=0x7800087372&varPage=home)
 
-Fees: $30.00. Max 50 participants - first come first served!
+Fees: $125/$30 (students). Max 50 participants - first come first served!
 Includes food & drinks, eligibility for prizes, and a fancy t-shirt.
 
 **Scholarships**:  Several scholarships will be available to promote education and diversity. Please contact micheldumontier at stanford.edu to request or sponsor a scholarship!
