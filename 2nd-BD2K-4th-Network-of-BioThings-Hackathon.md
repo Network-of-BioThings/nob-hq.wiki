@@ -82,9 +82,9 @@ Please visit **and contribute your own ideas to** the [specific list of project 
 **Sponsors**
 * CEDAR BD2K Center of Excellence (http://med.stanford.edu/cedar.html)
 * Heart of Data Science BD2K Center of Excellence (http://www.heartbd2k.org/)
-* BioCaddie BD2K Data Discovery Index (https://biocaddie.org/)
+* BioCaddie BD2K Data Discovery Index (http://biocaddie.org/)
 
 <img src="http://med.stanford.edu/cedar/_jcr_content/main/panel_builder/panel_1/image.img.320.high.jpg" width="150"/>
-<img src="http://www.heartbd2k.org/sites/549320f52fc5cc862b000002/theme/images/logo-crop.png" width="200"/> 
-
+<img src="http://www.heartbd2k.org/sites/5615f3cb575ab4b335000002/theme/images/logo-crop.png" width="200"/> 
+<img src="https://biocaddie.org/sites/default/files/biocaddie-logo.png" width="200"/>
 
