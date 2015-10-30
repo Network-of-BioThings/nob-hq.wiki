@@ -77,7 +77,7 @@ We welcome any project that a) is awesome and b) can be linked back to the missi
 
 Please feel free to either come up with something completely new or take an existing open source project and expand its functionality.
 
-Please visit **and contribute your own ideas to** the [specific list of project ideas](https://docs.google.com/document/d/1PAFMyfrZw59H8T-SEHmQXCYHUP506sA3afsIZFogCWQ/edit?usp=sharing).
+Please visit **and contribute your own ideas to** the [specific list of project ideas](https://docs.google.com/document/d/1PAFMyfrZw59H8T-SEHmQXCYHUP506sA3afsIZFogCWQ/edit?usp=sharing).  Take a look at [projects from the last hackathon](https://docs.google.com/document/d/1eGEsTnEyM_zg5a_v2gBt_k7XzNeiJ7-mLnMB0k1_1hs/edit).
 
 **Sponsors**
 * CEDAR BD2K Center of Excellence (http://med.stanford.edu/cedar.html)
