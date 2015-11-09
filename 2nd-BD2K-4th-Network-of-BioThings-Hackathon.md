@@ -85,6 +85,6 @@ Please visit **and contribute your own ideas to** the [specific list of project 
 * BioCaddie BD2K Data Discovery Index (http://biocaddie.org/)
 
 <img src="http://med.stanford.edu/cedar/_jcr_content/main/panel_builder/panel_1/image.img.320.high.jpg" width="150"/>
-<img src="http://www.heartbd2k.org/sites/5615f3cb575ab4b335000002/theme/images/logo-crop.png" width="200"/> 
+<img src="http://www.heartbd2k.org/sites/563ae0e0e65b9ac0af000003/theme/images/logo-crop.png" width="200"/> 
 <img src="https://biocaddie.org/sites/default/files/biocaddie-logo.png" width="200"/>
 
