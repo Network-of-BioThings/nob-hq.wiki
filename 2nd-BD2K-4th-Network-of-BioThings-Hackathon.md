@@ -42,18 +42,27 @@ Welcome social / project team formation
 ***Thursday, Nov 19***
 
 9am-? : 
+
 Breakfast
+
 Hacking!
+
 Lunch on your own
+
 Hacking!
-Dinner at Stanford Golf Course.
+
+7pm: Dinner at Stanford Golf Course.
 
 ***Friday, Nov 20***
 
 9am-2pm : 
+
 Breakfast!
+
 Hacking!
+
 Lunch on your own
+
 Demo/Presentation preparation
 
 2pm-3pm :
