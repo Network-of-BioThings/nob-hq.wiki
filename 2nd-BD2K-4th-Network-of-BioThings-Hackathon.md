@@ -37,33 +37,26 @@ During this hackathon we will work on projects relating to any of the major chal
 ***Wednesday, Nov 18***
 
 6pm-10pm : 
-Welcome social / project team formation
+ * Welcome social 
+ * Food
+ * project pitches and team formation
 
 ***Thursday, Nov 19***
 
 9am-? : 
-
-Breakfast
-
-Hacking!
-
-Lunch on your own
-
-Hacking!
-
-7pm: Dinner at Stanford Golf Course.
+ * Breakfast
+ * Hacking!
+ * Lunch on your own
+ * Hacking!
+ * 7pm: Dinner at Stanford Golf Course.
 
 ***Friday, Nov 20***
 
 9am-2pm : 
-
-Breakfast!
-
-Hacking!
-
-Lunch on your own
-
-Demo/Presentation preparation
+ * Breakfast!
+ * Hacking!
+ * Lunch on your own
+ * Demo/Presentation preparation
 
 2pm-3pm :
 Pitches and Demos
