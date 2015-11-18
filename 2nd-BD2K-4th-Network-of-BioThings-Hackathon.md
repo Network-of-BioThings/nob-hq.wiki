@@ -48,7 +48,7 @@ During this hackathon we will work on projects relating to any of the major chal
 9am-? : 
  * Breakfast
  * Hacking!
- * Lunch on your own
+ * Lunch provided
  * Hacking!
  * 7pm: Dinner at Stanford Golf Course.
 
@@ -57,7 +57,7 @@ During this hackathon we will work on projects relating to any of the major chal
 9am-2pm : 
  * Breakfast!
  * Hacking!
- * Lunch on your own
+ * Lunch provided
  * Demo/Presentation preparation
 
 2pm-3pm :
