@@ -90,12 +90,13 @@ Please feel free to either come up with something completely new or take an exis
 
 Please visit **and contribute your own ideas to** the [specific list of project ideas](https://docs.google.com/document/d/1PAFMyfrZw59H8T-SEHmQXCYHUP506sA3afsIZFogCWQ/edit?usp=sharing).  Take a look at [projects from the last hackathon](https://docs.google.com/document/d/1eGEsTnEyM_zg5a_v2gBt_k7XzNeiJ7-mLnMB0k1_1hs/edit).
 
+A list of this year's projects can be found [here](https://docs.google.com/document/d/1KZebZkmKAHL7K3UeCKQgxynRTHBG9tObLNKKc9w4jLw/edit?usp=sharing)
+
 **Sponsors**
 * CEDAR BD2K Center of Excellence (http://med.stanford.edu/cedar.html)
 * Heart of Data Science BD2K Center of Excellence (http://www.heartbd2k.org/)
-* BioCaddie BD2K Data Discovery Index (http://biocaddie.org/)
 
 <img src="http://med.stanford.edu/cedar/_jcr_content/main/panel_builder/panel_1/image.img.320.high.jpg" width="150"/>
 <img src="http://www.heartbd2k.org/sites/563ae0e0e65b9ac0af000003/theme/images/logo-crop.png" width="200"/> 
-<img src="https://biocaddie.org/sites/default/files/biocaddie-logo.png" width="200"/>
+
 
