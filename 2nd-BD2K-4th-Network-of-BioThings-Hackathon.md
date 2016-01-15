@@ -66,7 +66,7 @@ Pitches and Demos
 3:30pm :
 Prize announcements
 
-**Registration**: [Registration Open](https://app.certain.com/profile/web/index.cfm?PKwebID=0x7800087372&varPage=home)
+**Registration**: [Registration closed]
 
 Fees: $125/$30 (students). Max 50 participants - first come first served!
 Includes food & drinks, eligibility for prizes, and a fancy t-shirt.
